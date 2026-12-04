@@ -5,6 +5,8 @@ description: Ein ausführlicher Leitfaden zur Leindotter-Produktion im Jahr 2023
 
 # Anbau von Leindotter auf dem Bauernhof - Von der Aussaat bis zur Ernte
 
+*Zusammenfassung eines US-Videos aus dem Jahr 2023 über Sustainable Oils in Montana. Die Bedingungen von Regenrate sind anders: siehe [regenrate.com](https://www.regenrate.com/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/bcSk3hPmlzI?si=xxdZ3lNfPU-GG6jr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>

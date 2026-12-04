@@ -11,16 +11,16 @@ description: Learn about the Saving Soils Camelina project and its findings on g
 
 ## Summary
 
-### Exploring Camelina: A Versatile Winter Crop for Soil Conservation and Moisture Utilization
+### Exploring Camelina: A Versatile Winter Crop for Soil Conservation and Moisture Utilisation
 
-In modern agriculture, the introduction of diverse crops to rotation schedules is crucial for soil health, moisture utilization, and weed control. One such promising crop is camelina—a hardy, oilseed plant known for its resilience and adaptability. This project, in partnership with RBC and the Weston Foundation, aims to provide insights into how camelina can be effectively grown in varying conditions. Below, we delve into the findings from a 2-year trial involving different seeding rates, depths, and planting schedules.
+In modern agriculture, the introduction of diverse crops to rotation schedules is crucial for soil health, moisture utilisation, and weed control. One such promising crop is camelina—a hardy, oilseed plant known for its resilience and adaptability. This project, in partnership with RBC and the Weston Foundation, aims to provide insights into how camelina can be effectively grown in varying conditions. Below, we delve into the findings from a 2-year trial involving different seeding rates, depths, and planting schedules.
 
 #### The Objectives of the Camelina Project
 
 The primary goals of this project are multi-faceted:
 
-- **Soil Conservation:** By planting winter crops like camelina, we aim to hold the soil in place during the fall and utilize available moisture.
-- **Moisture Utilization:** Camelina's ability to grow in both fall and spring helps to make better use of soil moisture.
+- **Soil Conservation:** By planting winter crops like camelina, we aim to hold the soil in place during the autumn and utilise available moisture.
+- **Moisture Utilisation:** Camelina's ability to grow in both autumn and spring helps to make better use of soil moisture.
 - **Crop Diversification:** Introducing camelina into crop rotations expands market opportunities and supports overall agricultural biodiversity.
 
 #### Experimental Design
@@ -35,7 +35,7 @@ The trial tested three different seeding rates:
 
 ##### Seeding Depths
 
-Two seeding depths were analyzed:
+Two seeding depths were analysed:
 
 1. **Shallow Depth**
 2. **Deeper Depth**
@@ -51,8 +51,8 @@ The timing of seeding was also varied:
 
 The trial was conducted in two distinct locations:
 
-1. **Church Location:** Characterized by lower moisture.
-2. **Pivot Site (Irrigated Location):** Characterized by higher moisture.
+1. **Church Location:** Characterised by lower moisture.
+2. **Pivot Site (Irrigated Location):** Characterised by higher moisture.
 
 ##### Church Location
 
@@ -94,4 +94,4 @@ Camelina's growth patterns are also influenced by planting depth and timing:
 
 The initial findings from this trial underline the complexity and potential of camelina as a winter crop. The project will continue to monitor these trends and gather more comprehensive data over the two-year duration. This data will be valuable for informing best practices in seeding timings, rates, and depths tailored to varying moisture conditions.
 
-For farmers and agricultural stakeholders, these insights can guide decisions on integrating camelina into crop rotations, ensuring soil health, and optimizing moisture utilization. Keep an eye on our website and events for further updates as the study progresses.
+For farmers and agricultural stakeholders, these insights can guide decisions on integrating camelina into crop rotations, ensuring soil health, and optimising moisture utilisation. Keep an eye on Farming Smarter's website and events for further updates as the study progresses.

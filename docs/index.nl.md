@@ -3,28 +3,28 @@ title: Waarom Camelina Telen?
 description: Ontdek de belangrijkste voordelen van het telen van camelina als een duurzame en winstgevende gewaskeuze.
 ---
 # Waarom Camelina Telen?
-Camelina is een voordelige gewaskeuze voor boeren die op zoek zijn naar winstgevende, duurzame en veerkrachtige landbouwopties, vooral in droge en uitdagende klimaten. Het biedt een hoge vraag als grondstof voor de productie van duurzame vliegtuigbrandstof (SAF), vereist geen nieuwe investeringen in apparatuur en kan de bodemgezondheid verbeteren binnen gewasrotaties.
+Camelina is een voordelige gewaskeuze voor boeren die op zoek zijn naar winstgevende, duurzame en veerkrachtige landbouwopties: een geoogst tussengewas dat tussen twee voedselhoofdgewassen wordt geteeld, in de zomer of in de winter. Het biedt een hoge vraag als grondstof voor de productie van duurzame vliegtuigbrandstof (SAF), vereist geen nieuwe investeringen in apparatuur en kan de bodemgezondheid verbeteren binnen gewasrotaties.
 
 ## Hoge Vraag naar Duurzame Vliegtuigbrandstof
 
-- **Opkomende Voorkeursgrondstof:** Camelina is de voorkeursoliezaadgewas geworden voor de productie van duurzame vliegtuigbrandstof (SAF) vanwege zijn hoge oliegehalte en ultralage koolstofintensiteit vergeleken met alternatieve gewassen.
+- **Een Grondstof die aan de EU-Regels Voldoet:** De Europese ReFuelEU-verordening eist grondstoffen voor duurzame vliegtuigbrandstof (SAF) die voldoen aan 2BS-duurzaamheid, de uitstoot met 80% verminderen en geen verandering van landgebruik veroorzaken. Camelina die als tussengewas wordt geteeld, voldoet aan deze criteria.
 - **Groeiende Markt Mogelijkheid:** Met een verwachte toenemende vraag in de komende jaren, is er behoefte aan uitgebreide teelt van camelina, wat een lucratieve kans biedt voor innovatieve telers.
 
 ## Agronomische Voordelen
 
 - **Veerkrachtig Gewas:** Oorspronkelijk afkomstig uit Oost-Europa en behorend tot de mosterdfamilie, lijkt camelina op koolzaad maar met superieure droogte- en vorsttolerantie in het voorjaar, waardoor het kan gedijen in minder ideale klimaten.
-- **Korte Groeiperiode:** Camelina rijpt in 85-110 dagen, waardoor het geschikt is voor verschillende plantingschema's en regio's.
-- **Efficiënt Gebruik van Bodemvocht:** Het wortelsysteem is efficiënt in droge omstandigheden, met een gemiddelde opbrengst van 1,5 ton per hectare, en kan meer dan 2 ton per hectare opleveren bij hogere regenval en goed beheer.
+- **Korte Groeiperiode:** Zomertussengewas: 100 tot 120 dagen. Wintertussengewas: gezaaid in oktober tot november, geoogst in juni tot juli.
+- **Opbrengsten:** Zomertussengewas: gemiddeld 0,8 tot 1,2 t/ha. Wintertussengewas: 1,2 tot 2,0 t/ha verwacht.
 
 ## Flexibiliteit in Gewasrotaties
 
-- **Dubbelteelt Potentieel:** Camelina kan dienen als het eerste gewas in dubbelteeltrotaties, waardoor boeren twee gewassen in één seizoen van hetzelfde land kunnen oogsten.
-- **Winter- en Voorjaarsvariëteiten:** Opties voor zowel winter- als voorjaarsaanplant bieden flexibiliteit, met plantvensters van half oktober tot februari, afhankelijk van de regio.
+- **Dubbelteelt Potentieel:** Camelina past in de periode tussen twee hoofdgewassen, zodat u in hetzelfde jaar een extra oogst van hetzelfde perceel haalt.
+- **Zomer- en Winterprogramma:** Twee programma's: een zomertussengewas na de graanoogst en een wintertussengewas vóór het volgende hoofdgewas. Zomer: zaaien uiterlijk 1 juli. Winter: zaaien van 1 oktober tot 30 november.
 
 ## Geen Extra Apparatuur Investeringen
 
 - **Gebruik Bestaande Machines:** Boeren kunnen camelina telen met hun huidige plantmachines en combines, waardoor de noodzaak voor nieuwe machineaankopen wordt geëlimineerd.
-- **Deelname aan Conservatieprogramma's:** Camelina kan deelnemen aan rotatieprogramma's voor conservatiegewassen gericht op bodem bescherming en verbetering van de bodemgezondheid.
+- **GLB-Aangifte:** Camelina wordt in het GLB als tussengewas aangegeven, nooit als hoofdgewas.
 
 ## Bodemgezondheid en Nutriëntenbeheer
 
@@ -32,7 +32,7 @@ Camelina is een voordelige gewaskeuze voor boeren die op zoek zijn naar winstgev
 
 ## Ondersteuning en Winstgevendheid
 
-- **Marktkansen:** Telers kunnen contracten afsluiten tegen vaste prijzen per ton, wat zorgt voor een gegarandeerde markt en stabiel inkomen.
-- **Agronomische Ondersteuning:** Partnerschappen kunnen het leveren van zaaizaden en nauwe samenwerking van voorzaai tot oogst omvatten om de opbrengst en winstgevendheid te maximaliseren.
+- **Marktkansen:** Telers kunnen een contract afsluiten tegen een vaste prijs per ton, afgesproken vóór het zaaien, wat zorgt voor een gegarandeerde markt en stabiel inkomen.
+- **Agronomische Ondersteuning:** Regenrate levert het zaad, regelt het transport en begeleidt u van zaai tot oogst. In het zomerprogramma drogen en reinigen we ook uw oogst.
 
-**Geïnteresseerd in het Telen van Camelina?** Overweeg om camelina te integreren in uw landbouwactiviteiten om bij te dragen aan een schonere energietoekomst en de winstgevendheid van uw boerderij te vergroten.
+**Geïnteresseerd in het Telen van Camelina?** Overweeg om camelina te integreren in uw landbouwactiviteiten om bij te dragen aan een schonere energietoekomst en de winstgevendheid van uw boerderij te vergroten. Regenrate levert het zaad, begeleidt u het hele seizoen en spreekt de aankoopprijs af vóór het zaaien, met een gegarandeerde afnemer voor uw oogst. Neem contact op via cameline@regenrate.com.

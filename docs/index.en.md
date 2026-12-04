@@ -3,28 +3,28 @@ title: Why Grow Camelina?
 description: Discover the key benefits of growing camelina as a sustainable and profitable crop choice.
 ---
 # Why Grow Camelina?
-Camelina is an advantageous crop choice for farmers seeking profitable, sustainable, and resilient agricultural options, especially in dryland and challenging climates. It offers high demand as a feedstock for sustainable aviation fuel (SAF) production, requires no new equipment investments, and can enhance soil health within crop rotations.
+Camelina is an advantageous crop choice for farmers seeking profitable, sustainable, and resilient agricultural options: a harvested intermediate crop grown between two main food crops, in summer or in winter. It offers high demand as a feedstock for sustainable aviation fuel (SAF) production, requires no new equipment investments, and can enhance soil health within crop rotations.
 
 ## High Demand for Sustainable Aviation Fuel
 
-- **Emerging Feedstock of Choice:** Camelina has become the preferred oilseed crop for sustainable aviation fuel (SAF) production due to its high oil content and ultra-low carbon intensity compared to alternative crops.
+- **A Feedstock That Meets EU Rules:** EU ReFuelEU rules require sustainable aviation fuel (SAF) feedstocks that meet 2BS sustainability standards, cut emissions by 80% and cause no land-use change. Camelina grown as an intercrop meets these criteria.
 - **Growing Market Opportunity:** With increasing demand anticipated in the coming years, there's a need for expanded camelina cultivation, presenting a lucrative opportunity for innovative growers.
 
 ## Agronomic Advantages
 
 - **Resilient Crop:** Originating from Eastern Europe and belonging to the mustard family, camelina is similar to canola but with superior drought and spring freezing tolerance, allowing it to thrive in less-than-ideal climates.
-- **Short Growing Season:** Camelina matures in 85-110 days, making it suitable for various planting schedules and regions.
-- **Efficient Use of Soil Moisture:** Its root system is efficient in dryland conditions, yielding an average of 1.5 tonnes per hectare, and can exceed 2 tonnes per hectare with higher rainfall and proper management.
+- **Short Growing Season:** Summer intercrop: 100 to 120 days. Winter intercrop: sown October to November, harvested June to July.
+- **Yields:** Summer intercrop: 0.8 to 1.2 t/ha on average. Winter intercrop: 1.2 to 2.0 t/ha expected.
 
 ## Flexibility in Crop Rotations
 
-- **Double-Cropping Potential:** Camelina can serve as the first crop in double-crop rotations, enabling farmers to harvest two crops in a single season from the same land.
-- **Winter and Spring Varieties:** Options for both winter and spring planting allow for flexibility, with planting windows from mid-October through February, depending on the region.
+- **Double-Cropping Potential:** Camelina fits the gap between two main crops, so you harvest an extra crop from the same field in the same year.
+- **Summer and Winter Programmes:** Two programmes: a summer intercrop after the cereal harvest and a winter intercrop before the next main crop. Summer intercrop: sow by 1 July. Winter intercrop: sow 1 October to 30 November.
 
 ## No Additional Equipment Investments
 
 - **Use Existing Machinery:** Farmers can cultivate camelina using their current planting equipment and combines, eliminating the need for new machinery purchases.
-- **Conservation Program Participation:** Camelina can participate in conservation crop rotation programs focused on soil protection and health improvement.
+- **CAP Declaration:** Camelina is declared as an intercrop under the CAP, never as a main crop.
 
 ## Soil Health and Nutrient Management
 
@@ -32,7 +32,7 @@ Camelina is an advantageous crop choice for farmers seeking profitable, sustaina
 
 ## Support and Profitability
 
-- **Market Opportunities:** Growers can secure contracts at fixed prices per tonnes, ensuring a guaranteed market and stable income.
-- **Agronomic Support:** Partnerships may include provided planting seeds and close collaboration from pre-planting through harvest to maximize yield and profitability.
+- **Market Opportunities:** Growers can secure a contract at a fixed price per tonne, agreed before you sow, ensuring a guaranteed market and stable income.
+- **Agronomic Support:** Regenrate supplies the seed, organises transport and supports you from sowing to harvest. In the summer programme we also dry and clean your harvest.
 
-**Interested in Growing Camelina?** Consider integrating camelina into your farming operations to contribute to a cleaner energy future and boost your farm's profitability.
+**Interested in Growing Camelina?** Consider integrating camelina into your farming operations to contribute to a cleaner energy future and boost your farm's profitability. Regenrate supplies the seed, supports you through the season and agrees the purchase price before you sow, with a guaranteed buyer for your harvest. Contact us at cameline@regenrate.com.

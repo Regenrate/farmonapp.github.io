@@ -3,28 +3,28 @@ title: Warum Leindotter Anbauen?
 description: Entdecken Sie die wichtigsten Vorteile des Anbaus von Leindotter als nachhaltige und rentable Anbauwahl.
 ---
 # Warum Leindotter Anbauen?
-Leindotter ist eine vorteilhafte Anbauwahl für Landwirte, die rentable, nachhaltige und widerstandsfähige landwirtschaftliche Optionen suchen, insbesondere in Trockengebieten und herausfordernden Klimazonen. Es bietet eine hohe Nachfrage als Rohstoff für die Produktion von nachhaltigem Flugkraftstoff (SAF), erfordert keine neuen Ausrüstungsinvestitionen und kann die Bodengesundheit innerhalb von Fruchtfolgen verbessern.
+Leindotter ist eine vorteilhafte Anbauwahl für Landwirte, die rentable, nachhaltige und widerstandsfähige landwirtschaftliche Optionen suchen: eine geerntete Zwischenfrucht zwischen zwei Hauptkulturen für Lebensmittel, im Sommer oder im Winter. Es bietet eine hohe Nachfrage als Rohstoff für die Produktion von nachhaltigem Flugkraftstoff (SAF), erfordert keine neuen Ausrüstungsinvestitionen und kann die Bodengesundheit innerhalb von Fruchtfolgen verbessern.
 
 ## Hohe Nachfrage nach nachhaltigem Flugkraftstoff
 
-- **Aufstrebender Rohstoff der Wahl:** Leindotter hat sich aufgrund seines hohen Ölgehalts und seiner extrem niedrigen Kohlenstoffintensität im Vergleich zu alternativen Kulturen als bevorzugte Ölsaat für die Produktion von nachhaltigem Flugkraftstoff (SAF) etabliert.
+- **Ein Rohstoff, der die EU-Regeln erfüllt:** Die EU-Verordnung ReFuelEU verlangt Rohstoffe für nachhaltigen Flugkraftstoff (SAF), die die 2BS-Nachhaltigkeitskriterien erfüllen, die Emissionen um 80 % senken und keine Landnutzungsänderung verursachen. Leindotter als Zwischenfrucht erfüllt diese Kriterien.
 - **Wachsende Marktchance:** Mit einer steigenden Nachfrage in den kommenden Jahren besteht Bedarf an einer erweiterten Leindotter-Kultivierung, was eine lukrative Gelegenheit für innovative Landwirte darstellt.
 
 ## Agronomische Vorteile
 
 - **Widerstandsfähige Kultur:** Ursprünglich aus Osteuropa stammend und zur Familie der Senfgewächse gehörend, ist Leindotter ähnlich wie Raps, jedoch mit überlegener Trockenheits- und Frühlingsfrosttoleranz, was es ermöglicht, in weniger idealen Klimazonen zu gedeihen.
-- **Kurze Wachstumsperiode:** Leindotter reift in 85-110 Tagen, was es für verschiedene Pflanzpläne und Regionen geeignet macht.
-- **Effiziente Nutzung der Bodenfeuchtigkeit:** Sein Wurzelsystem ist in Trockengebieten effizient und liefert durchschnittlich 1,5 Tonnen pro Hektar, kann aber bei höherem Niederschlag und richtiger Bewirtschaftung über 2 Tonnen pro Hektar erreichen.
+- **Kurze Wachstumsperiode:** Sommerzwischenfrucht: 100 bis 120 Tage. Winterzwischenfrucht: Aussaat Oktober bis November, Ernte Juni bis Juli.
+- **Erträge:** Sommerzwischenfrucht: durchschnittlich 0,8 bis 1,2 t/ha. Winterzwischenfrucht: 1,2 bis 2,0 t/ha erwartet.
 
 ## Flexibilität in Fruchtfolgen
 
-- **Doppelanbaupotenzial:** Leindotter kann als erste Kultur in Doppelanbau-Fruchtfolgen dienen, wodurch Landwirte zwei Ernten in einer Saison auf demselben Land einfahren können.
-- **Winter- und Frühjahrsvarianten:** Optionen für sowohl Winter- als auch Frühjahrsanbau ermöglichen Flexibilität, mit Pflanzfenstern von Mitte Oktober bis Februar, je nach Region.
+- **Doppelanbaupotenzial:** Leindotter passt in die Lücke zwischen zwei Hauptkulturen, so ernten Sie im selben Jahr eine zusätzliche Kultur auf demselben Feld.
+- **Sommer- und Winterprogramm:** Zwei Programme: eine Sommerzwischenfrucht nach der Getreideernte und eine Winterzwischenfrucht vor der nächsten Hauptkultur. Sommer: Aussaat bis spätestens 1. Juli. Winter: Aussaat vom 1. Oktober bis 30. November.
 
 ## Keine zusätzlichen Ausrüstungsinvestitionen
 
 - **Verwendung vorhandener Maschinen:** Landwirte können Leindotter mit ihrer aktuellen Pflanzenausrüstung und Mähdreschern anbauen, wodurch keine neuen Maschinenanschaffungen erforderlich sind.
-- **Teilnahme an Naturschutzprogrammen:** Leindotter kann an Fruchtfolgeprogrammen teilnehmen, die sich auf den Bodenschutz und die Verbesserung der Bodengesundheit konzentrieren.
+- **GAP-Erklärung:** Leindotter wird im Rahmen der GAP als Zwischenfrucht angegeben, nie als Hauptkultur.
 
 ## Bodengesundheit und Nährstoffmanagement
 
@@ -32,7 +32,7 @@ Leindotter ist eine vorteilhafte Anbauwahl für Landwirte, die rentable, nachhal
 
 ## Unterstützung und Rentabilität
 
-- **Marktmöglichkeiten:** Landwirte können Verträge zu festen Preisen pro Tonne abschließen, was einen garantierten Markt und ein stabiles Einkommen sichert.
-- **Agronomische Unterstützung:** Partnerschaften können die Bereitstellung von Pflanzensamen und enge Zusammenarbeit von der Vorpflanzung bis zur Ernte umfassen, um den Ertrag und die Rentabilität zu maximieren.
+- **Marktmöglichkeiten:** Landwirte können einen Vertrag zu einem festen Preis pro Tonne abschließen, der vor der Aussaat vereinbart wird, was einen garantierten Markt und ein stabiles Einkommen sichert.
+- **Agronomische Unterstützung:** Regenrate stellt das Saatgut bereit, organisiert den Transport und begleitet Sie von der Aussaat bis zur Ernte. Im Sommerprogramm trocknen und reinigen wir auch Ihre Ernte.
 
-**Interessiert am Anbau von Leindotter?** Erwägen Sie, Leindotter in Ihre landwirtschaftlichen Betriebe zu integrieren, um zu einer saubereren Energiezukunft beizutragen und die Rentabilität Ihres Betriebs zu steigern.
+**Interessiert am Anbau von Leindotter?** Erwägen Sie, Leindotter in Ihre landwirtschaftlichen Betriebe zu integrieren, um zu einer saubereren Energiezukunft beizutragen und die Rentabilität Ihres Betriebs zu steigern. Regenrate stellt das Saatgut bereit, begleitet Sie die ganze Saison und vereinbart den Ankaufspreis vor der Aussaat, mit einem garantierten Abnehmer für Ihre Ernte. Schreiben Sie uns: cameline@regenrate.com.

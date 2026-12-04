@@ -4,6 +4,8 @@ description: Leer over de voordelen van intercropping met camelina en andere gew
 ---
 # Camelina Verkennen: Een Nieuw Perspectief op de Productie van Hernieuwbare Diesel
 
+*Samenvatting van een Amerikaanse video over camelina en Sustainable Oils in Montana. De voorwaarden van Regenrate zijn anders: zie [regenrate.com](https://www.regenrate.com/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/xEPVEpQ50X8?si=VIkS8MTHWuVHJq4F" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>
@@ -96,4 +98,4 @@ Camelina vertegenwoordigt een opkomende grens in zowel de landbouw als hernieuwb
 
 Voor boeren biedt camelina een opwindende kans om hun gewassen te diversifiëren, de bodemgezondheid te verbeteren en deel te nemen aan de duurzame energiebeweging. Naarmate het initiatief zich uitbreidt over de Verenigde Staten, zullen de gezamenlijke inspanningen van onderzoekers, boeren en industriële partners cruciaal zijn om het volledige potentieel van camelina te realiseren.
 
-Blijf op de hoogte voor meer updates over deze fascinerende reis terwijl camelina blijft golven maken in de zoektocht naar duurzame en hernieuwbare energiebronnen. Als je geïnteresseerd bent om meer te leren over camelina of overweegt het voor je boerderij, neem dan contact op met Sustainable Oils en ontdek de mogelijkheden die dit opmerkelijke gewas te bieden heeft.
+Blijf op de hoogte voor meer updates over deze fascinerende reis terwijl camelina blijft golven maken in de zoektocht naar duurzame en hernieuwbare energiebronnen. Teelt u in Europa? Neem contact op met Regenrate: cameline@regenrate.com.

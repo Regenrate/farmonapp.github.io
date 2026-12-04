@@ -4,10 +4,7 @@ description: Leer hoe je water effectief kunt beheren om optimale groei en opbre
 ---
 # Waterbeheer
 
-Hoewel camelina droogtetolerant is, profiteert het van lichte irrigatie in belangrijke stadia, zoals na het zaaien, rozetstadium en bloei, om de opbrengst te optimaliseren.
+Hoewel camelina droogtetolerant is, wordt irrigatie in het zomertussengewas niet aanbevolen.
 
-- **Droogtetolerantie**: Camelina kan gedijen met weinig water, maar strategische irrigatie verhoogt de opbrengsten.
-- **Irrigatietiming**:
-    - **Na het zaaien**: Breng 10-20 mm aan om de kieming te bevorderen.
-    - **Rozetstadium**: 20-25 mm om de vroege vegetatieve groei te ondersteunen.
-    - **Bloei**: 25-35 mm om de zaadontwikkeling te maximaliseren.
+- **Droogtetolerantie**: Camelina kan gedijen met weinig water.
+- **Irrigatie**: In het zomertussengewas kan irrigatie de opkomst helpen, maar daarna stokt de groei vaak bij warm weer en neemt de onkruiddruk toe.

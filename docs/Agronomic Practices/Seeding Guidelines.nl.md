@@ -12,17 +12,17 @@ Een ideale zaadbedvoorbereiding zorgt voor een beter contact tussen zaad en bode
 
 ## Directe Zaaihoeveelheden
 
-- **Zaaihoeveelheid**: 6-8 kg/ha (5-7 lbs/a) is de aanbevolen zaaihoeveelheid, met een rijafstand tussen 12,5-15 cm (5-6 in). Verhoogde zaaihoeveelheden hebben niet geleid tot een hogere opbrengst.
-- **Diepte**: Voor directe inzaai wordt een diepte van 0,5-1,5 cm aanbevolen. Dieper zaaien tot 3 cm is ook mogelijk, maar zal de kieming vertragen. Pas de diepte aan op basis van de bodemvochtigheid en de verwachte weersomstandigheden.
+- **Zaaihoeveelheid**: 6 tot 8 kg/ha (6 bij gangbaar zaaien, 8 bij direct zaaien) is de aanbevolen zaaihoeveelheid, met een rijafstand tussen 12,5-15 cm. Verhoogde zaaihoeveelheden hebben niet geleid tot een hogere opbrengst.
+- **Diepte**: Zaai op 0 tot 1,5 cm: het zaad is heel klein en heeft weinig reserves. Pas de diepte aan op basis van de bodemvochtigheid en de verwachte weersomstandigheden.
 
 ## Uitzaai en Luchtzaaihoeveelheden
 
-Camelina kan worden uitgestrooid en er zijn voorbeelden van luchtzaaien met drones, hoewel er geen aanbevolen hoeveelheden bestaan voor dronezaaien. Het lichte zaad betekent dat factoren zoals de hoogte van de strooier en windomstandigheden moeten worden overwogen voor een goede dekking. Lichte inwerking wordt aanbevolen. Typische hoeveelheden voor uitzaai liggen rond de 12-15 kg/ha, hoewel hier meer onderzoek naar nodig is. Sommige studies hebben gelijkwaardige of betere resultaten aangetoond, dus het is de moeite waard om te overwegen vanwege de doorgaans lagere kosten van uitzaai (Schillinger2012).
+Camelina kan worden uitgestrooid en zaaien met een drone is mogelijk: 10 kg/ha, op een schoon perceel en met kans op regen na het zaaien, tot een week vóór de oogst van het vorige gewas. Het lichte zaad betekent dat factoren zoals de hoogte van de strooier en windomstandigheden moeten worden overwogen voor een goede dekking. Lichte inwerking wordt aanbevolen. Onze hoeveelheid voor uitstrooien is 10 kg/ha. Sommige studies hebben gelijkwaardige of betere resultaten aangetoond, dus het is de moeite waard om te overwegen vanwege de doorgaans lagere kosten van uitzaai (Schillinger2012).
 
 ## Zaaitiming
 
-De zaaitiming is een van de meest contextafhankelijke keuzes die gemaakt moeten worden. Meestal wordt aanbevolen om te zaaien wanneer herfst- of voorjaarsgranen worden gezaaid.
+De zaaitiming is een van de meest contextafhankelijke keuzes die gemaakt moeten worden. Zomertussengewas: zaaien uiterlijk 1 juli. Wintertussengewas: zaaien van 1 oktober tot 30 november.
 
-- **Winter Camelina**: Zaaien in de herfst in koudere regio's moet gebeuren van eind september tot midden oktober voor de beste resultaten. Er zijn successen geboekt later dan dat in sommige regio's. Er moet voldoende tijd zijn voor de vestiging van de cotyledonen, en het is beter voor het begin van de rozet.
+- **Winter Camelina**: Zaai van 1 oktober tot 30 november, op de datum die voor je perceel is afgesproken. Een van onze percelen, gezaaid op 6 november, bracht 1,4 t/ha op. Er moet voldoende tijd zijn voor de vestiging van de cotyledonen, en het is beter voor het begin van de rozet.
 
-- **Voorjaars Camelina**: Zaaien in de lente moet gebeuren zodra winterannuële onkruiden kunnen worden geëlimineerd en de bodem kan worden bewerkt voor het zaaien. De koudebestendige aard van Camelina maakt zeer vroeg zaaien mogelijk. Voorjaars Camelina kan in de herfst worden gezaaid in warmere mediterrane klimaten, meestal uiterlijk half tot eind november, afhankelijk van het klimaat.
+- **Voorjaars Camelina**: Zaaien in de lente moet gebeuren zodra winterannuële onkruiden kunnen worden geëlimineerd en de bodem kan worden bewerkt voor het zaaien. De koudebestendige aard van Camelina maakt zeer vroeg zaaien mogelijk. Voorjaarsrassen die begin november worden gezaaid, testen we in ons proefnetwerk.
