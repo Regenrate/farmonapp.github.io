@@ -1,13 +1,16 @@
-site_name: Camelina
+site_name: Camelina | Regenrate
+site_description: Practical guide to growing camelina as a cover crop, from Regenrate.
 site_url: https://grow.regenrate.com
 extra_css:
   - stylesheets/extra.css
 theme:
   name: material
   custom_dir: overrides
-  palette: 
+  font: false
+  palette:
+    scheme: default
     primary: custom
-    accent: deep orange
+    accent: custom
   logo: assets/logo.svg
   favicon: images/favicon.png
   features:
@@ -23,7 +26,9 @@ theme:
 plugins:
   - social:
       cards_layout_options:
-        background_color: "#34312c"
+        background_color: "#412121"
+        color: "#FF9F9F"
+        font_family: Barlow
   - search
   - i18n:
       docs_structure: suffix
@@ -48,6 +53,7 @@ plugins:
           name: Deutsch
           build: true
 extra:
+  generator: false
   analytics:
     provider: google
     property: G-YBTSEJ527G
@@ -67,9 +73,9 @@ extra:
   consent:
     title: Cookie consent
     description: >- 
-      We use cookies to recognize your repeated visits and preferences, as well
+      We use cookies to recognise your repeated visits and preferences, as well
       as to measure the effectiveness of our documentation and whether users
       find what they're searching for. With your consent, you're helping us to
-      make grow.regenrate.com  better.
+      make grow.regenrate.com better.
     
-copyright: Copyright &copy; 2024 RegenRate
+copyright: Regenrate

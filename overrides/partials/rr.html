@@ -1,0 +1,76 @@
+{#- Regenrate strings and links, per language. Framer has en, fr and es;
+    pt, nl and de point to the English pages. -#}
+{%- macro base(loc) -%}
+  {%- if loc == "fr" -%}https://www.regenrate.com/fr/{%- elif loc == "es" -%}https://www.regenrate.com/es/{%- else -%}https://www.regenrate.com/{%- endif -%}
+{%- endmacro -%}
+{%- macro t(loc, key) -%}
+{%- set s = {
+  "en": {
+    "guide": "Camelina growing guide",
+    "announce": "Free seed and a guaranteed buyer for your cover crop.",
+    "adviser": "Speak to an adviser",
+    "cta_title": "Grow camelina with Regenrate",
+    "cta_body": "Free certified seed delivered to your farm, agronomy support through the season, and a purchase price agreed before you sow. Payment within 60 days of delivery.",
+    "discover": "Visit regenrate.com",
+    "privacy": "Privacy policy",
+    "contact": "Contact",
+    "entity": "Regenrate is a trade name of FarmOn B.V."
+  },
+  "fr": {
+    "guide": "Guide de culture de la cameline",
+    "announce": "Semences gratuites et un acheteur garanti pour votre couvert.",
+    "adviser": "Parler à un conseiller",
+    "cta_title": "Cultivez la cameline avec Regenrate",
+    "cta_body": "Semences certifiées livrées gratuitement sur votre ferme, accompagnement agronomique toute la saison et un prix d'achat fixé avant le semis. Paiement sous 60 jours après livraison.",
+    "discover": "Découvrir Regenrate",
+    "privacy": "Politique de confidentialité",
+    "contact": "Contact",
+    "entity": "Regenrate est un nom commercial de FarmOn B.V."
+  },
+  "es": {
+    "guide": "Guía de cultivo de camelina",
+    "announce": "Semilla gratuita y un comprador garantizado para tu cultivo de cobertura.",
+    "adviser": "Habla con un asesor",
+    "cta_title": "Cultiva camelina con Regenrate",
+    "cta_body": "Semilla certificada gratuita entregada en tu finca, asesoramiento agronómico durante toda la campaña y un precio de compra acordado antes de sembrar. Pago en un plazo de 60 días tras la entrega.",
+    "discover": "Descubre Regenrate",
+    "privacy": "Política de privacidad",
+    "contact": "Contacto",
+    "entity": "Regenrate es un nombre comercial de FarmOn B.V."
+  },
+  "pt": {
+    "guide": "Guia de cultivo de camelina",
+    "announce": "Semente gratuita e um comprador garantido para a sua cultura de cobertura.",
+    "adviser": "Fale com um consultor",
+    "cta_title": "Cultive camelina com a Regenrate",
+    "cta_body": "Semente certificada gratuita entregue na sua exploração, apoio agronómico durante toda a campanha e um preço de compra acordado antes da sementeira. Pagamento no prazo de 60 dias após a entrega.",
+    "discover": "Conheça a Regenrate",
+    "privacy": "Política de privacidade",
+    "contact": "Contacto",
+    "entity": "Regenrate é um nome comercial da FarmOn B.V."
+  },
+  "nl": {
+    "guide": "Teeltgids camelina",
+    "announce": "Gratis zaad en een gegarandeerde afnemer voor uw groenbedekker.",
+    "adviser": "Spreek een adviseur",
+    "cta_title": "Teel camelina met Regenrate",
+    "cta_body": "Gratis gecertificeerd zaad op uw bedrijf geleverd, teeltbegeleiding het hele seizoen en een aankoopprijs die vóór het zaaien vastligt. Betaling binnen 60 dagen na levering.",
+    "discover": "Ontdek Regenrate",
+    "privacy": "Privacybeleid",
+    "contact": "Contact",
+    "entity": "Regenrate is een handelsnaam van FarmOn B.V."
+  },
+  "de": {
+    "guide": "Leindotter-Anbauratgeber",
+    "announce": "Kostenloses Saatgut und ein garantierter Abnehmer für Ihre Zwischenfrucht.",
+    "adviser": "Mit einem Berater sprechen",
+    "cta_title": "Leindotter anbauen mit Regenrate",
+    "cta_body": "Kostenloses zertifiziertes Saatgut frei Hof, agronomische Begleitung über die ganze Saison und ein Abnahmepreis, der vor der Aussaat feststeht. Zahlung innerhalb von 60 Tagen nach Lieferung.",
+    "discover": "Regenrate entdecken",
+    "privacy": "Datenschutz",
+    "contact": "Kontakt",
+    "entity": "Regenrate ist ein Handelsname der FarmOn B.V."
+  }
+} -%}
+{{- (s[loc] if loc in s else s["en"])[key] -}}
+{%- endmacro -%}

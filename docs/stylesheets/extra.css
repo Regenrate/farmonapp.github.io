@@ -1,20 +1,150 @@
+/* Regenrate brand theme for grow.regenrate.com
+   Colours and type follow the Regenrate Brand Guidelines 2025 and the live
+   regenrate.com site: Light Pink header, Temptress footer, cream page. */
+
+@font-face { font-family: "Barlow"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/Barlow-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 400; font-style: italic; font-display: swap; src: url("../fonts/Barlow-Italic.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/Barlow-Medium.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/Barlow-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 700; font-style: normal; font-display: swap; src: url("../fonts/Barlow-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Semi Condensed"; font-weight: 900; font-style: normal; font-display: swap; src: url("../fonts/BarlowSemiCondensed-Black.woff2") format("woff2"); }
+
 :root {
-    --md-primary-fg-color:        #34312c;
-    --md-primary-fg-color--light: #ffb056;
-    --md-primary-fg-color--dark:  #FC8500;
-  }
-/* Change the link color and add an underline */
+  --rr-pink: #FF9F9F;
+  --rr-temptress: #412121;
+  --rr-cream: #F9F5EB;
+  --rr-cornsilk: #FFFAE0;
+  --rr-carmine: #AF3E3E;
 
-
-
-
-/* Links in the content of the documentation */
-.md-content a {
-  color: #FC8500; /* Your preferred color */
-  text-decoration: underline; /* Underline links */
+  --md-text-font: "Barlow";
+  --md-code-font: ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
-.md-content a:hover {
-  color: #FC8500; /* Optional hover color */
-  text-decoration: underline;
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--rr-pink);
+  --md-primary-fg-color--light: #FFC2C2;
+  --md-primary-fg-color--dark: var(--rr-carmine);
+  --md-primary-bg-color: var(--rr-temptress);
+  --md-primary-bg-color--light: rgba(65, 33, 33, 0.7);
+  --md-accent-fg-color: var(--rr-carmine);
+  --md-accent-fg-color--transparent: rgba(175, 62, 62, 0.1);
+
+  --md-default-bg-color: var(--rr-cream);
+  --md-default-fg-color: var(--rr-temptress);
+  --md-default-fg-color--light: rgba(65, 33, 33, 0.72);
+  --md-default-fg-color--lighter: rgba(65, 33, 33, 0.4);
+  --md-default-fg-color--lightest: rgba(65, 33, 33, 0.1);
+  --md-typeset-color: var(--rr-temptress);
+  --md-typeset-a-color: var(--rr-carmine);
+
+  --md-footer-bg-color: var(--rr-temptress);
+  --md-footer-bg-color--dark: #2E1717;
+  --md-footer-fg-color: var(--rr-pink);
+  --md-footer-fg-color--light: rgba(255, 159, 159, 0.8);
+  --md-footer-fg-color--lighter: rgba(255, 159, 159, 0.55);
 }
+
+/* Header: pink bar, Temptress logotype, as on regenrate.com */
+.md-header { box-shadow: none; border-bottom: 1px solid rgba(65, 33, 33, 0.12); }
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg { height: 1.05rem; width: auto; }
+.md-header__topic:first-child { font-weight: 600; letter-spacing: 0.01em; }
+
+.rr-header-link {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0.4rem;
+  padding: 0.3rem 0.8rem;
+  border: 1.5px solid var(--rr-temptress);
+  border-radius: 999px;
+  color: var(--rr-temptress);
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.rr-header-link:hover,
+.rr-header-link:focus-visible { background: var(--rr-temptress); color: var(--rr-pink); }
+@media screen and (max-width: 59.984375em) { .rr-header-link { display: none; } }
+
+/* Search field sits on the pink bar */
+@media screen and (min-width: 60em) {
+  .md-search__form { background-color: rgba(65, 33, 33, 0.08); }
+  .md-search__form:hover { background-color: rgba(65, 33, 33, 0.14); }
+  .md-search__input::placeholder { color: rgba(65, 33, 33, 0.7); }
+  .md-search__input + .md-search__icon { color: var(--rr-temptress); }
+}
+
+/* Announcement bar */
+.md-banner { background-color: var(--rr-temptress); color: var(--rr-cornsilk); }
+.rr-announce { text-align: center; font-size: 0.75rem; }
+.rr-announce a { color: var(--rr-pink); font-weight: 600; text-decoration: none; }
+.rr-announce a:hover { text-decoration: underline; }
+
+/* Headings */
+.md-typeset h1 {
+  font-family: "Barlow Semi Condensed", "Barlow", sans-serif;
+  font-weight: 900;
+  font-size: 2.3em;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--rr-temptress);
+}
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 { font-weight: 600; color: var(--rr-temptress); letter-spacing: -0.005em; }
+.md-typeset h2 { font-size: 1.45em; }
+
+/* Links in content */
+.md-content a { color: var(--rr-carmine); text-decoration: underline; text-underline-offset: 0.15em; }
+.md-content a:hover { color: var(--rr-temptress); }
+
+/* Navigation */
+.md-nav__item--section > .md-nav__link { color: var(--rr-temptress); font-weight: 700; }
+.md-nav__link--active,
+.md-nav__link:is(:focus, :hover) { color: var(--rr-carmine); }
+
+/* Call to action under every page */
+.rr-cta {
+  margin: 3rem 0 1rem;
+  padding: 1.6rem 1.8rem;
+  border-radius: 14px;
+  background: var(--rr-temptress);
+  color: var(--rr-cornsilk);
+}
+.md-typeset .rr-cta h2 {
+  margin: 0 0 0.5rem;
+  font-family: "Barlow Semi Condensed", "Barlow", sans-serif;
+  font-weight: 900;
+  font-size: 1.6em;
+  line-height: 1.1;
+  color: var(--rr-pink);
+}
+.md-typeset .rr-cta p { margin: 0 0 1.2rem; max-width: 38em; color: var(--rr-cornsilk); }
+.rr-cta__actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.md-content .rr-cta a.rr-btn {
+  display: inline-block;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.md-content .rr-cta a.rr-btn--primary { background: var(--rr-pink); color: var(--rr-temptress); }
+.md-content .rr-cta a.rr-btn--primary:hover { background: var(--rr-cornsilk); color: var(--rr-temptress); }
+.md-content .rr-cta a.rr-btn--ghost { border: 1.5px solid var(--rr-pink); color: var(--rr-pink); }
+.md-content .rr-cta a.rr-btn--ghost:hover { background: var(--rr-pink); color: var(--rr-temptress); }
+
+/* Footer */
+.md-footer-meta { background-color: var(--md-footer-bg-color--dark); }
+.md-copyright { color: var(--md-footer-fg-color--light); }
+.rr-footer-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.3rem; }
+.rr-footer-links a { color: var(--rr-pink); }
+.rr-footer-links a:hover { text-decoration: underline; }
+
+/* The brand is in the logo; no repeated site name above the sidebar on desktop */
+@media screen and (min-width: 76.25em) { .md-nav--primary > .md-nav__title { display: none; } }
+
+/* Cookie consent buttons */
+.md-consent__controls .md-button { color: var(--rr-temptress); border-color: var(--rr-temptress); }
+.md-consent__controls .md-button--primary { background-color: var(--rr-temptress); border-color: var(--rr-temptress); color: var(--rr-cornsilk); }

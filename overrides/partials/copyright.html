@@ -1,0 +1,12 @@
+{% import "partials/rr.html" as rr %}
+{% set rr_loc = i18n_page_locale | d(config.theme.language) | d("en") %}
+<div class="md-copyright">
+  <div class="md-copyright__highlight">
+    &copy; {{ build_date_utc.year }} Regenrate. {{ rr.t(rr_loc, "entity") }}
+  </div>
+  <nav class="rr-footer-links" aria-label="Regenrate">
+    <a href="{{ rr.base(rr_loc) }}">regenrate.com</a>
+    <a href="{{ rr.base(rr_loc) }}contact">{{ rr.t(rr_loc, "contact") }}</a>
+    <a href="{{ rr.base(rr_loc) }}privacy-policy">{{ rr.t(rr_loc, "privacy") }}</a>
+  </nav>
+</div>

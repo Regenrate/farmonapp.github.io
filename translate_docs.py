@@ -8,7 +8,7 @@ import aiofiles
 from openai import AsyncAzureOpenAI
 
 # Read API key from environment variable
-api_key = os.environ.get("AZURE_OPENAI_API_KEY", "32a943563fed492397b60a760f12851d")
+api_key = os.environ.get("AZURE_OPENAI_API_KEY")
 if not api_key:
     print("Error: The AZURE_OPENAI_API_KEY environment variable is not set.")
     sys.exit(1)
