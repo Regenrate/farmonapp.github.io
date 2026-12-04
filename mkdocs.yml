@@ -40,18 +40,43 @@ plugins:
         - locale: fr
           name: Français
           build: true
+          nav_translations:
+            Agronomic Practices: Pratiques agronomiques
+            Economics: Économie
+            External Resources: Ressources externes
+            Market Demand: Débouchés
         - locale: es
           name: Español
           build: true
+          nav_translations:
+            Agronomic Practices: Prácticas agronómicas
+            Economics: Economía
+            External Resources: Recursos externos
+            Market Demand: Demanda del mercado
         - locale: pt
           name: Português
           build: true
+          nav_translations:
+            Agronomic Practices: Práticas agronómicas
+            Economics: Economia
+            External Resources: Recursos externos
+            Market Demand: Procura do mercado
         - locale: nl
           name: Nederlands
           build: true
+          nav_translations:
+            Agronomic Practices: Teeltpraktijk
+            Economics: Economie
+            External Resources: Externe bronnen
+            Market Demand: Marktvraag
         - locale: de
           name: Deutsch
           build: true
+          nav_translations:
+            Agronomic Practices: Anbaupraxis
+            Economics: Wirtschaftlichkeit
+            External Resources: Externe Quellen
+            Market Demand: Marktnachfrage
 extra:
   generator: false
   analytics:
