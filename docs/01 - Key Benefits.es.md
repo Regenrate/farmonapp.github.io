@@ -19,4 +19,4 @@ La camelina puede ser utilizada como un cultivo intermedio de verano o un cultiv
 - **Uso Flexible**: Se cultiva como cultivo intermedio cosechado entre dos cultivos principales, sola o con un cultivo acompañante como la alfalfa o el trébol.
 - **Salud del Suelo**: Mientras crece, también cubre el suelo, lo que ayuda a prevenir la erosión, capturar nitratos y mejorar la estructura del suelo.
 - **Agricultura Sostenible**: Aprovecha el periodo entre dos cultivos principales con un cultivo productivo que mejora la tierra para la próxima temporada de siembra.
-- **Reducción de Insumos**: Requiere insumos mínimos debido a sus bajas necesidades de nutrientes y agua, haciéndola económicamente viable incluso con rendimientos ligeramente menores.
+- **Reducción de Insumos**: Requiere insumos mínimos debido a sus bajas necesidades de nutrientes y agua, por lo que puede ser rentable incluso con rendimientos más bajos.

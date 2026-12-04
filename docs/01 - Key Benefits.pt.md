@@ -19,4 +19,4 @@ A camelina pode ser usada como uma cultura intermediária de verão ou como uma 
 - **Uso Flexível**: Cultivada como cultura intermediária colhida entre duas culturas principais, sozinha ou com uma cultura companheira como a alfafa ou o trevo.
 - **Saúde do Solo**: Enquanto cresce, também cobre o solo, ajudando a prevenir a erosão, captar nitratos e melhorar a estrutura do solo.
 - **Agricultura Sustentável**: Aproveita o período entre duas culturas principais com uma cultura produtiva que melhora a terra para a próxima estação de plantio.
-- **Redução de Insumos**: Requer insumos mínimos devido às suas baixas necessidades de nutrientes e água, tornando-se economicamente viável mesmo com rendimentos ligeiramente menores.
+- **Redução de Insumos**: Requer insumos mínimos devido às suas baixas necessidades de nutrientes e água, por isso pode ser rentável mesmo com rendimentos mais baixos.

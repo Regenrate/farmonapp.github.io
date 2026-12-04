@@ -19,4 +19,4 @@ Leindotter kann als Zwischenkultur im Sommer oder als Deckfrucht verwendet werde
 - **Flexible Nutzung**: Wird als geerntete Zwischenfrucht zwischen zwei Hauptkulturen angebaut, allein oder mit einer Begleitpflanze wie Luzerne oder Klee.
 - **Bodengesundheit**: Während er wächst, bedeckt er auch den Boden und hilft so, Erosion zu verhindern, Nitrate einzufangen und die Bodenstruktur zu verbessern.
 - **Nachhaltige Landwirtschaft**: Nutzt die Zeit zwischen zwei Hauptkulturen für eine produktive Kultur, die das Land für die nächste Pflanzsaison verbessert.
-- **Reduzierte Inputs**: Benötigt aufgrund seines geringen Nährstoff- und Wasserbedarfs nur minimale Inputs, was es wirtschaftlich trotz leicht geringerer Erträge macht.
+- **Reduzierte Inputs**: Benötigt aufgrund seines geringen Nährstoff- und Wasserbedarfs nur minimale Inputs, sodass er sich auch bei geringeren Erträgen lohnen kann.

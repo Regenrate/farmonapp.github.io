@@ -19,4 +19,4 @@ Camelina can be used as an intermediate summer crop or a cover crop, offering fl
 - **Flexible Use**: Grown as a harvested intercrop between two main crops, alone or with a companion crop such as lucerne or clover.
 - **Soil Health**: While it grows, it also covers the soil, helping to prevent erosion, capture nitrates and improve soil structure.
 - **Sustainable Farming**: Uses the intercrop period between two main crops for a productive crop that improves the land for the next planting season.
-- **Reduced Inputs**: Requires minimal inputs due to its low nutrient and water needs, making it economically even with slightly lower yields.
+- **Reduced Inputs**: Requires minimal inputs due to its low nutrient and water needs, so it can pay even with lower yields.

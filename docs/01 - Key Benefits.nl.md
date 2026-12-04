@@ -19,4 +19,4 @@ Camelina kan worden gebruikt als tussengewas in de zomer of als dekgewas, wat fl
 - **Flexibel Gebruik**: Geteeld als geoogst tussengewas tussen twee hoofdgewassen, alleen of samen met een begeleidend gewas zoals luzerne of klaver.
 - **Bodemgezondheid**: Tijdens de groei bedekt het ook de bodem, wat helpt erosie te voorkomen, nitraten op te vangen en de bodemstructuur te verbeteren.
 - **Duurzame Landbouw**: Benut de periode tussen twee hoofdgewassen voor een productief gewas dat de grond verbetert voor het volgende plantseizoen.
-- **Verminderde Inputs**: Vereist minimale inputs vanwege de lage voedings- en waterbehoefte, waardoor het economisch rendabel is, zelfs met iets lagere opbrengsten.
+- **Verminderde Inputs**: Vereist minimale inputs vanwege de lage voedings- en waterbehoefte, zodat de teelt ook bij lagere opbrengsten kan lonen.
