@@ -4,6 +4,8 @@ description: Erfahren Sie mehr über die Vorteile der Mischkultur von Leindotter
 ---
 # Erforschung von Leindotter: Eine neue Perspektive auf die Produktion von erneuerbarem Diesel
 
+*Zusammenfassung eines US-Videos über Leindotter und Sustainable Oils in Montana. Die Bedingungen von Regenrate sind anders: siehe [regenrate.com](https://www.regenrate.com/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/xEPVEpQ50X8?si=VIkS8MTHWuVHJq4F" title="YouTube-Video-Player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>
@@ -96,4 +98,4 @@ Leindotter stellt eine aufstrebende Grenze sowohl in der Landwirtschaft als auch
 
 Für Landwirte bietet Leindotter eine aufregende Möglichkeit, ihre Pflanzenvielfalt zu erweitern, die Bodengesundheit zu verbessern und an der nachhaltigen Energiewende teilzunehmen. Während sich die Initiative über die Vereinigten Staaten ausweitet, werden die gemeinsamen Anstrengungen von Forschern, Landwirten und Industriepartnern entscheidend sein, um das volle Potenzial von Leindotter zu realisieren.
 
-Bleiben Sie auf dem Laufenden für weitere Updates zu dieser faszinierenden Reise, während Leindotter weiterhin Wellen in der Suche nach nachhaltigen und erneuerbaren Energiequellen schlägt. Wenn Sie mehr über Leindotter erfahren oder es für Ihren Betrieb in Betracht ziehen möchten, wenden Sie sich an Sustainable Oils und erkunden Sie die Möglichkeiten, die diese bemerkenswerte Pflanze zu bieten hat.
+Bleiben Sie auf dem Laufenden für weitere Updates zu dieser faszinierenden Reise, während Leindotter weiterhin Wellen in der Suche nach nachhaltigen und erneuerbaren Energiequellen schlägt. Sie wirtschaften in Europa? Kontaktieren Sie Regenrate: cameline@regenrate.com.

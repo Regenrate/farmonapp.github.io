@@ -4,6 +4,8 @@ description: Learn about the benefits of intercropping camelina with other crops
 ---
 # Exploring Camelina: A New Perspective on Renewable Diesel Production
 
+*Summary of a US video about camelina and Sustainable Oils in Montana. Regenrate's terms are different: see [regenrate.com](https://www.regenrate.com/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/xEPVEpQ50X8?si=VIkS8MTHWuVHJq4F" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>
@@ -96,4 +98,4 @@ Camelina represents a burgeoning frontier in both agriculture and renewable ener
 
 For farmers, camelina offers an exciting opportunity to diversify their crops, improve soil health, and participate in the sustainable energy movement. As the initiative expands across the United States, the collective efforts of researchers, farmers, and industry partners will be pivotal in realizing camelina’s full potential.
 
-Stay tuned for more updates on this fascinating journey as camelina continues to make waves in the quest for sustainable and renewable energy sources. If you’re interested in learning more about camelina or considering it for your farm, reach out to Sustainable Oils and explore the possibilities that this remarkable crop has to offer.
+Stay tuned for more updates on this fascinating journey as camelina continues to make waves in the quest for sustainable and renewable energy sources. Farming in Europe? Contact Regenrate: cameline@regenrate.com.

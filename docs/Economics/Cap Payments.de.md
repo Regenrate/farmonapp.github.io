@@ -4,4 +4,6 @@ description: Erfahren Sie mehr über die Zahlungen der Gemeinsamen Agrarpolitik 
 ---
 # GAP-Zahlungen
 
-Dieser Abschnitt befindet sich noch in der Entwicklung. Bitte schauen Sie später wieder vorbei, um Updates zu erhalten.
+Leindotter wird als Zwischenfrucht zwischen zwei Hauptkulturen für Lebensmittel angebaut und darf im Rahmen der GAP nie als Hauptkultur angegeben werden.
+
+- **Winterzwischenfrucht**: Für die Bezahlung Ihrer Ernte sind Ihre GAP-Unterlagen nötig (GAP-Antrag, Anbauplan und Aussaatnachweis), die zeigen, dass der Leindotter als Zwischenfrucht zwischen zwei Hauptkulturen für Lebensmittel angebaut wurde.

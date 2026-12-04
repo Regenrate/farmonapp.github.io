@@ -8,22 +8,23 @@ Here we go over all the considerations to prepare the field to seed a successful
 
 ## Field Selection
 
-When planting camelina it is important to consider the crops and herbicide residue that have been used previously on the field. Likewise it is wise to consider the beneficial effects of the crop on the field for the proceeding crop. 
+When planting camelina it is important to consider the crops and herbicide residue that have been used previously on the field. Likewise it is wise to consider the beneficial effects of the crop on the field for the following crop. 
 
 - **Previous Crops**: It is important to consider the potential weeds in the field from the previous crop of particular concern are grass species. 
+- **Rapeseed**: Fields with rapeseed in the previous year are not eligible (winter: previous two years), because rapeseed volunteers cannot be controlled in camelina.
 - **Herbicide Awareness**: Pay attention to herbicide residues, especially ALS and PDS herbicides from previous crops, which can affect camelina growth in dry conditions. Some herbicides can persist in the soil, so consult local experts to verify if the land is safe for camelina.
 - **Weed Control**: Choose parcels with minimal weed pressure, especially grasses. Ensure effective weed management before sowing, as camelina competes poorly with weeds in its early stages.
-- **Proceeding crop**: The biofumigant effect of camelina can be used to increase yield in crops such as corn, sorghum, or other crops where control of soil fungus and bacteria can be helpful.
+- **Following crop**: We are testing the effect of winter camelina on the next maize crop in our trial network.
 - **Waterlogged soils**: Avoid fields where waterlogging is an issue as camelina does not like to be waterlogged for long periods of time.
 
-## Seedbed and Soil Preperation
+## Seedbed and Soil Preparation
 
-Ideal seedbed preperation will ensure better seed to soil contact for this shallowly seeded crop. However seeding into a diversity of soils has proven successfull due to the plasticity of camelina. Direct sowing is preferred where the conservation of moisture is important.
+Ideal seedbed preparation will ensure better seed to soil contact for this shallowly seeded crop. However seeding into a diversity of soils has proven successful due to the plasticity of camelina. Direct, conventional or broadcast sowing all work.
 
 ### Soil Moisture
 
-- **Direct Sowing**: Strongly recommended to preserve soil moisture, especially in dry conditions. 
-- **Shallow Cultivation**: If required, limit to a maximum of 2-3 cm depth to prevent unnecessary moisture loss and maintain a favorable seedbed.
+- **Sowing Method**: Direct, conventional or broadcast sowing all work. Choose the method case by case with our team, depending on the situation, the weather and the equipment available.
+- **Shallow Cultivation**: If required, limit to a maximum of 2-3 cm depth to prevent unnecessary moisture loss and maintain a favourable seedbed.
 - **Moisture Conservation**: Camelina performs best when soil moisture is conserved. Avoid deep tillage that could deplete moisture reserves.
 
 ### Stubble Management
@@ -36,22 +37,22 @@ Proper stubble management is crucial for camelina to ensure good seed-to-soil co
 
 ## Direct Seeding rates
 
-- **Seeding Rate**: 6-8 kg/ha (5-7lbs/a) is the recommended seeding rate, with row spacing between 12.5-15 cm (5-6 in). Increased seeding rates has not lead to increased yield. 
-- **Depth**: For direct sowing 0.5-1.5 cm is recommended. However, deeper seeding up to 3 cm will also work, but will delay germination.  Adjust depth based on soil moisture conditions and upcoming weather.
-- **Seed Drills**: Camelina can be seeded using standard cereal grain drills but carefull attention will be needed due to its small seed size. If drills for smaller seeds are available such as is typically found on no till drills they are ideal. 
+- **Seeding Rate**: 6 to 8 kg/ha (6 for conventional drilling, 8 for direct drilling) is the recommended seeding rate, with row spacing between 12.5-15 cm. Increased seeding rates has not lead to increased yield. 
+- **Depth**: Sow at 0 to 1.5 cm: the seed is tiny and has few reserves. Adjust depth based on soil moisture conditions and upcoming weather.
+- **Seed Drills**: Camelina can be seeded using standard cereal grain drills but careful attention will be needed due to its small seed size. If drills for smaller seeds are available such as is typically found on no till drills they are ideal. 
 
-## Broadcast and Ariel Seeding rates
+## Broadcast and Aerial Seeding rates
 
 Camelina can be broadcast and it has been done successfully. The lightweight seed means factors like height of the broadcaster and wind conditions must be considered for good coverage.
 
-- **Drone Seeding**: and there are examples of aireal seeding by drone, though no recommended rates exist for drone seeding.  Light incorporation is recommended. 
-- **Seeding Rate**: Typical rates for broadcasting are around 12-15 kg/ha, though more research on this is needed, however some have shown equal or better results, so it is worth considering due to broadcast usually being lower cost. [Schillenger 2012] (https//:doi.org/10.1016/j.fcr.2012.02.019).
+- **Drone Seeding**: Drone or broadcast sowing uses 10 kg/ha, on a clean field with rain likely after sowing. It is possible up to a week before the previous crop is harvested. Light incorporation is recommended.
+- **Seeding Rate**: Our rate for broadcasting is 10 kg/ha. Some studies have shown equal or better results with broadcasting, so it is worth considering as it is usually lower cost [Schillinger 2012](https://doi.org/10.1016/j.fcr.2012.02.019).
 
 ## Seeding Timing
 
-Seeding timing is the most context dependent choices to be made based on weather, soil, temperature, preceding crops etc. In general, it is recommended to seed when fall or spring cereals are seeded.
+Seeding timing is the most context dependent choices to be made based on weather, soil, temperature, preceding crops etc. Summer intercrop: sow by 1 July. Winter intercrop: sow 1 October to 30 November.
 
-- **Winter Camelina**: Seeding in the fall in colder regions needs to be done from the end of September to the middle of October for best results. There have been successes later than that in some regions. There needs to be enough time for the establishment of the cotyledons, and better for the beginning of the rosette. 
+- **Winter Camelina**: Sow from 1 October to 30 November, on the date agreed for your field. One of our fields sown on 6 November yielded 1.4 t/ha. There needs to be enough time for the establishment of the cotyledons, and better for the beginning of the rosette. 
 
-- **Spring Camelina**: Seeding in the spring should happen at the first chance that winter annual weeds can be terminated and the soil can be worked for seeding. The cold hardy nature of Camelina allows for very early seeding. Spring Camelina can be seeded in the fall in warmer Mediterranean climates, typically by mid to late November at the latest climate dependent. 
+- **Spring Camelina**: Seeding in the spring should happen at the first chance that winter annual weeds can be terminated and the soil can be worked for seeding. The cold hardy nature of Camelina allows for very early seeding. Spring varieties sown in early November are being tested in our trial network. 
 

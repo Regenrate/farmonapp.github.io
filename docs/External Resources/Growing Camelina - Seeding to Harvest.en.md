@@ -5,6 +5,8 @@ description: An in-depth guide to camelina production in 2023, covering the cult
 
 # Growing Camelina on the Farm - Seeding to Harvest
 
+*Summary of a 2023 US video about Sustainable Oils in Montana. Regenrate's terms are different: see [regenrate.com](https://www.regenrate.com/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/bcSk3hPmlzI?si=xxdZ3lNfPU-GG6jr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>
@@ -49,7 +51,7 @@ The first step in the camelina growing process is the contract agreement between
 
 Planting camelina involves precise techniques to maximize yield and minimize weed pressure. Farmers often use equipment like the Pottinger disc drill for ultra-narrow row spacing. The seed placement is critical, and Sustainable Oils provides hands-on support to ensure correct depth settings.
 
-"We seated in ultra-narrow row spacing on this crop in order to try to maximize production per acre and minimize any pressures for weeds by really packing the seed population in with camelina," Riley explains.
+"We seeded in ultra-narrow row spacing on this crop in order to try to maximize production per acre and minimize any pressures for weeds by really packing the seed population in with camelina," Riley explains.
 
 In terms of soil preparation, farmers typically use vertical tillage tools to incorporate fertilizer into the soil before planting. Kyle, a Sustainable Oils expert, assists farmers in setting the required seed depth, a crucial factor particularly with tiny seeds like camelina.
 
@@ -59,7 +61,7 @@ Fertilizer application plays a vital role in the health and yield of camelina. E
 
 ##### Harvest
 
-Harvesiting camelina poses unique challenges. The crop is similar to canola but has thicker, rounder pods, making threshing and separation more complex. Harvest timing is crucial to minimize shattering, where ripe pods break open and seeds fall out. Farmers need to balance fan speeds and sieve settings to separate pods without blowing out the small seeds.
+Harvesting camelina poses unique challenges. The crop is similar to canola but has thicker, rounder pods, making threshing and separation more complex. Harvest timing is crucial to minimize shattering, where ripe pods break open and seeds fall out. Farmers need to balance fan speeds and sieve settings to separate pods without blowing out the small seeds.
 
 "You cannot tell how good your sample is in this crop by just looking at it because all of these pods are going to settle to the top," explains Riley. The goal is to run a high amount of tailings to keep recirculating the crop for a cleaner yield.
 

@@ -4,6 +4,8 @@ description: Découvrez les avantages de la culture intercalaire de la caméline
 ---
 # Explorer la Caméline : Une Nouvelle Perspective sur la Production de Diesel Renouvelable
 
+*Résumé d'une vidéo américaine sur la caméline et Sustainable Oils dans le Montana. Les conditions de Regenrate sont différentes : voir [regenrate.com](https://www.regenrate.com/fr/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/xEPVEpQ50X8?si=VIkS8MTHWuVHJq4F" title="Lecteur vidéo YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>
@@ -96,4 +98,4 @@ La caméline représente une frontière en plein essor à la fois en agriculture
 
 Pour les agriculteurs, la caméline offre une opportunité excitante de diversifier leurs cultures, d'améliorer la santé du sol et de participer au mouvement de l'énergie durable. Alors que l'initiative s'étend à travers les États-Unis, les efforts collectifs des chercheurs, des agriculteurs et des partenaires industriels seront essentiels pour réaliser tout le potentiel de la caméline.
 
-Restez à l'écoute pour plus de mises à jour sur ce voyage fascinant alors que la caméline continue de faire des vagues dans la quête de sources d'énergie durables et renouvelables. Si vous êtes intéressé par la caméline ou envisagez de l'introduire sur votre exploitation, contactez Sustainable Oils et explorez les possibilités qu'offre cette culture remarquable.
+Restez à l'écoute pour plus de mises à jour sur ce voyage fascinant alors que la caméline continue de faire des vagues dans la quête de sources d'énergie durables et renouvelables. Vous cultivez en Europe ? Contactez Regenrate : cameline@regenrate.com.

@@ -6,8 +6,8 @@ description: Descubre los beneficios de la camelina como un cultivo de biocombus
 # Camelina como Biocombustible
 La camelina es un cultivo perfecto para biocombustibles sostenibles con un vasto potencial de mercado, ofreciendo un bajo impacto ambiental y evitando la competencia con la producción de alimentos, todo mientras cumple con los estándares clave de certificación.
 
-- La camelina es adecuada para tierras marginales, requiriendo menos recursos como agua y fertilizantes en comparación con los cultivos tradicionales.
+- La camelina se cultiva como cultivo intermedio en tierras agrícolas validadas, entre dos cultivos principales alimentarios.
 - Su alto contenido de aceite la hace altamente eficiente para la producción de biocombustibles, especialmente en la industria de la aviación, donde los combustibles bajos en carbono tienen una alta demanda.
-- El cultivo no desplaza a los cultivos alimentarios, abordando el debate de alimentos vs. combustibles y apoyando la agricultura sostenible.
-- La camelina cumple con los estándares de certificación EU RED II e ISCC, asegurando el acceso a los mercados europeos de biocombustibles y añadiendo credibilidad a su sostenibilidad.
-- El mercado de los biocombustibles sostenibles está expandiéndose rápidamente, y la escalabilidad de la camelina en diversas regiones crea una oportunidad de crecimiento infinita para productores e inversores.
+- Se cultiva entre dos cultivos alimentarios, así que nunca sustituye a ninguno, abordando el debate de alimentos vs. combustibles y apoyando la agricultura sostenible.
+- La camelina se cultiva bajo el esquema de certificación 2BSvs, en línea con la directiva europea RED III, asegurando el acceso a los mercados europeos de biocombustibles y añadiendo credibilidad a su sostenibilidad.
+- El mercado de los biocombustibles sostenibles está creciendo: el reglamento europeo ReFuelEU exige combustibles de aviación sostenibles, y la camelina cultivada como cultivo intermedio cumple sus criterios.

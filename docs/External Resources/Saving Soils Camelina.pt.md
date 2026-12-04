@@ -94,4 +94,4 @@ Os padrões de crescimento da camelina também são influenciados pela profundid
 
 As descobertas iniciais deste ensaio sublinham a complexidade e o potencial da camelina como uma cultura de inverno. O projeto continuará a monitorar essas tendências e a coletar mais dados abrangentes ao longo dos dois anos de duração. Esses dados serão valiosos para informar as melhores práticas em tempos, taxas e profundidades de semeadura adaptadas a diferentes condições de umidade.
 
-Para agricultores e partes interessadas na agricultura, esses insights podem orientar decisões sobre a integração da camelina nas rotações de culturas, garantindo a saúde do solo e otimizando a utilização da umidade. Fique de olho em nosso site e eventos para mais atualizações à medida que o estudo avança.
+Para agricultores e partes interessadas na agricultura, esses insights podem orientar decisões sobre a integração da camelina nas rotações de culturas, garantindo a saúde do solo e otimizando a utilização da umidade. Fique de olho no site e nos eventos da Farming Smarter para mais atualizações à medida que o estudo avança.
