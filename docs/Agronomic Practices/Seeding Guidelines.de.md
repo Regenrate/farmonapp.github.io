@@ -55,3 +55,5 @@ Der Aussaatzeitpunkt ist eine der kontextabhängigsten Entscheidungen, die basie
 - **Winter Leindotter**: Säen Sie vom 1. Oktober bis 30. November, zu dem für Ihr Feld vereinbarten Termin. Eines unserer Felder, gesät am 6. November, brachte 1,4 t/ha. Es muss genügend Zeit für die Etablierung der Keimblätter und vorzugsweise für den Beginn der Rosette vorhanden sein.
 
 - **Frühjahrscamelina**: Die Aussaat im Frühjahr sollte so früh wie möglich erfolgen, sobald die Winterunkräuter beseitigt und der Boden für die Aussaat bearbeitet werden kann. Die kälteresistente Natur von Leindotter ermöglicht eine sehr frühe Aussaat. Frühjahrssorten, die Anfang November gesät werden, testen wir derzeit in unserem Versuchsnetzwerk.
+
+> **Aus der Praxis:** Antoine Galland (Département Aube, Frankreich) säte Leindotter per Drohne in die stehende Gerste, noch vor der Getreideernte. [Erfahrungsbericht lesen (Englisch)](https://www.regenrate.com/field-notes/antoine-galland-aude)

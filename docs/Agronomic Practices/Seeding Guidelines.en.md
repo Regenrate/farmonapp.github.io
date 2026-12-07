@@ -54,5 +54,6 @@ Seeding timing is the most context dependent choices to be made based on weather
 
 - **Winter Camelina**: Sow from 1 October to 30 November, on the date agreed for your field. One of our fields sown on 6 November yielded 1.4 t/ha. There needs to be enough time for the establishment of the cotyledons, and better for the beginning of the rosette. 
 
-- **Spring Camelina**: Seeding in the spring should happen at the first chance that winter annual weeds can be terminated and the soil can be worked for seeding. The cold hardy nature of Camelina allows for very early seeding. Spring varieties sown in early November are being tested in our trial network. 
+- **Spring Camelina**: Seeding in the spring should happen at the first chance that winter annual weeds can be terminated and the soil can be worked for seeding. The cold hardy nature of Camelina allows for very early seeding. Spring varieties sown in early November are being tested in our trial network.
 
+> **From the field:** Antoine Galland, who farms in the Aube, sowed camelina by drone into a standing barley crop, before the cereal harvest. [Read the story](https://www.regenrate.com/field-notes/antoine-galland-aude)

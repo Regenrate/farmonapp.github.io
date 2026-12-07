@@ -32,3 +32,5 @@ As regras após a colheita são diferentes no programa de verão e no de inverno
 - **Cultura Intermediária de Verão**: Colha mesmo que a cultura esteja úmida, até 25% de umidade. A Regenrate seca e limpa a colheita, sem penalização por impurezas.
 - **Cultura Intermediária de Inverno**: Entregue a colheita limpa e seca, com no máximo 9% de umidade e 2% de impurezas. Mande medir a umidade por uma cooperativa aprovada nas 24 horas seguintes à colheita.
 - **Armazenamento**: Armazene a camelina em um ambiente bem ventilado e seco para evitar mofo ou deterioração.
+
+> **Do campo:** Antoine Galland, no Aube (França), regulou a colheitadeira como para a canola, ajustando apenas a velocidade do cilindro e do ventilador. [Leia o depoimento (em inglês)](https://www.regenrate.com/field-notes/antoine-galland-aude)

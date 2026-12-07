@@ -16,4 +16,6 @@ Camelina is a short season, drought tolerant crop that has both winter and sprin
 
 ## Intercropping
 
-- **Winter Camelina**: Camelina can be grown with other crops simultaneously such as lentils or peas. It does not compete well with grains so it is not advised to intercrop with cereal grains. Due to its lack of shattering seed pods it has a longer harvest window and does not need to be swathed first, but can be also. There is more research needed to see other crops that would work intercropped with camelina.  
+- **Winter Camelina**: Camelina can be grown with other crops simultaneously such as lentils or peas. It does not compete well with grains so it is not advised to intercrop with cereal grains. Due to its lack of shattering seed pods it has a longer harvest window and does not need to be swathed first, but can be also. There is more research needed to see other crops that would work intercropped with camelina.
+
+> **From the field:** Loïs Robert, who farms in the Aube, grew 32 ha of camelina between a winter barley harvested in June and a sunflower sown the following April. [Read the story](https://www.regenrate.com/field-notes/lo%C3%AFs-robert-aude)

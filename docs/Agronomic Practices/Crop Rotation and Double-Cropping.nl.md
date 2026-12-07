@@ -17,3 +17,5 @@ Camelina is een kortseizoen, droogtetolerant gewas dat zowel winter- als lentety
 ## Tussengewas
 
 - **Winter Camelina**: Camelina kan tegelijkertijd met andere gewassen worden geteeld, zoals linzen of erwten. Het concurreert niet goed met granen, dus het wordt niet aanbevolen om te telen met graangewassen. Vanwege de niet-splijtende zaaddozen heeft het een langer oogstvenster en hoeft het niet eerst gedorsen te worden, maar het kan ook. Er is meer onderzoek nodig om te zien welke andere gewassen zouden werken als tussengewas met camelina.
+
+> **Uit de praktijk:** Loïs Robert, in de Aube (Frankrijk), teelde 32 ha camelina tussen wintergerst die in juni werd geoogst en zonnebloemen die in april van het volgende jaar werden gezaaid. [Lees het verhaal (Engels)](https://www.regenrate.com/field-notes/lo%C3%AFs-robert-aude)

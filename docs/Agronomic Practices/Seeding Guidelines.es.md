@@ -26,3 +26,5 @@ El momento de la siembra es una de las decisiones más dependientes del contexto
 - **Camelina de Invierno**: Siembra del 1 de octubre al 30 de noviembre, en la fecha acordada para tu parcela. Una de nuestras parcelas, sembrada el 6 de noviembre, rindió 1.4 t/ha. Debe haber suficiente tiempo para el establecimiento de los cotiledones, y mejor para el inicio de la roseta.
 
 - **Camelina de Primavera**: La siembra en primavera debe realizarse en la primera oportunidad en que las malezas anuales de invierno puedan ser eliminadas y el suelo pueda trabajarse para la siembra. La naturaleza resistente al frío de la camelina permite una siembra muy temprana. En nuestra red de ensayos estamos probando variedades de primavera sembradas a principios de noviembre.
+
+> **Desde el campo:** Antoine Galland, en el Aube (Francia), sembró la camelina con dron sobre una cebada en pie, antes de la cosecha del cereal. [Lee el testimonio](https://www.regenrate.com/es/field-notes/antoine-galland-aude)
