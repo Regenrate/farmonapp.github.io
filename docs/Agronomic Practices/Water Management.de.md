@@ -4,10 +4,7 @@ description: Erfahren Sie, wie Sie Wasser effektiv verwalten können, um optimal
 ---
 # Wassermanagement
 
-Obwohl Leindotter trockenheitstolerant ist, profitiert es von leichter Bewässerung in entscheidenden Phasen wie nach der Aussaat, der Rosettenphase und der Blüte, um den Ertrag zu optimieren.
+Obwohl Leindotter trockenheitstolerant ist, wird Bewässerung bei der Sommerzwischenfrucht nicht empfohlen.
 
-- **Trockenheitstoleranz**: Leindotter kann mit wenig Wasser gedeihen, aber strategische Bewässerung steigert die Erträge.
-- **Bewässerungszeitpunkte**:
-    - **Nach der Aussaat**: 10-20 mm aufbringen, um die Keimung zu unterstützen.
-    - **Rosettenphase**: 20-25 mm, um das frühe vegetative Wachstum zu fördern.
-    - **Blüte**: 25-35 mm, um die Samenentwicklung zu maximieren.
+- **Trockenheitstoleranz**: Leindotter kann mit wenig Wasser gedeihen.
+- **Bewässerung**: Bei der Sommerzwischenfrucht kann Bewässerung den Aufgang fördern, danach stockt das Wachstum bei Hitze aber oft, und der Unkrautdruck nimmt zu.

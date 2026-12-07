@@ -4,6 +4,8 @@ description: Aprenda sobre os benefícios de consorciar camelina com outras cult
 ---
 # Explorando Camelina: Uma Nova Perspectiva sobre a Produção de Diesel Renovável
 
+*Resumo de um vídeo norte-americano sobre a camelina e a Sustainable Oils em Montana. As condições da Regenrate são diferentes: veja [regenrate.com](https://www.regenrate.com/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/xEPVEpQ50X8?si=VIkS8MTHWuVHJq4F" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>
@@ -96,4 +98,4 @@ A camelina representa uma nova fronteira tanto na agricultura quanto na energia 
 
 Para os agricultores, a camelina oferece uma oportunidade empolgante de diversificar suas culturas, melhorar a saúde do solo e participar do movimento de energia sustentável. À medida que a iniciativa se expande pelos Estados Unidos, os esforços coletivos de pesquisadores, agricultores e parceiros da indústria serão fundamentais para realizar todo o potencial da camelina.
 
-Fique atento para mais atualizações sobre essa jornada fascinante enquanto a camelina continua a fazer ondas na busca por fontes de energia sustentáveis e renováveis. Se você está interessado em saber mais sobre a camelina ou considerá-la para sua fazenda, entre em contato com a Sustainable Oils e explore as possibilidades que essa cultura notável tem a oferecer.
+Fique atento para mais atualizações sobre essa jornada fascinante enquanto a camelina continua a fazer ondas na busca por fontes de energia sustentáveis e renováveis. Você cultiva na Europa? Entre em contato com a Regenrate: cameline@regenrate.com.

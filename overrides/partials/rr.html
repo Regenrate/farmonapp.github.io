@@ -1,0 +1,76 @@
+{#- Regenrate strings and links, per language. Framer has en, fr and es;
+    pt, nl and de point to the English pages. -#}
+{%- macro base(loc) -%}
+  {%- if loc == "fr" -%}https://www.regenrate.com/fr/{%- elif loc == "es" -%}https://www.regenrate.com/es/{%- else -%}https://www.regenrate.com/{%- endif -%}
+{%- endmacro -%}
+{%- macro t(loc, key) -%}
+{%- set s = {
+  "en": {
+    "guide": "Camelina growing guide",
+    "announce": "Camelina seed supplied and a guaranteed buyer for your harvest.",
+    "adviser": "Speak to an adviser",
+    "cta_title": "Grow camelina with Regenrate",
+    "cta_body": "Seed supplied by Regenrate, agronomy support through the season, and a purchase price agreed before you sow, with a guaranteed buyer for your harvest.",
+    "discover": "Visit regenrate.com",
+    "privacy": "Privacy policy",
+    "contact": "Contact",
+    "entity": "Regenrate is a trade name of FarmOn B.V."
+  },
+  "fr": {
+    "guide": "Guide de culture de la cameline",
+    "announce": "Semences de cameline fournies et un acheteur garanti pour votre récolte.",
+    "adviser": "Parler à un conseiller",
+    "cta_title": "Cultivez la cameline avec Regenrate",
+    "cta_body": "Semences fournies par Regenrate, accompagnement agronomique toute la saison et un prix d'achat fixé avant le semis, avec un acheteur garanti pour votre récolte.",
+    "discover": "Découvrir Regenrate",
+    "privacy": "Politique de confidentialité",
+    "contact": "Contact",
+    "entity": "Regenrate est un nom commercial de FarmOn B.V."
+  },
+  "es": {
+    "guide": "Guía de cultivo de camelina",
+    "announce": "Semilla de camelina suministrada y un comprador garantizado para tu cosecha.",
+    "adviser": "Habla con un asesor",
+    "cta_title": "Cultiva camelina con Regenrate",
+    "cta_body": "Semilla suministrada por Regenrate, asesoramiento agronómico durante toda la campaña y un precio de compra acordado antes de sembrar, con un comprador garantizado para tu cosecha.",
+    "discover": "Descubre Regenrate",
+    "privacy": "Política de privacidad",
+    "contact": "Contacto",
+    "entity": "Regenrate es un nombre comercial de FarmOn B.V."
+  },
+  "pt": {
+    "guide": "Guia de cultivo de camelina",
+    "announce": "Semente de camelina fornecida e um comprador garantido para a sua colheita.",
+    "adviser": "Fale com um consultor",
+    "cta_title": "Cultive camelina com a Regenrate",
+    "cta_body": "Semente fornecida pela Regenrate, apoio agronómico durante toda a campanha e um preço de compra acordado antes da sementeira, com um comprador garantido para a sua colheita.",
+    "discover": "Conheça a Regenrate",
+    "privacy": "Política de privacidade",
+    "contact": "Contacto",
+    "entity": "Regenrate é um nome comercial da FarmOn B.V."
+  },
+  "nl": {
+    "guide": "Teeltgids camelina",
+    "announce": "Camelinazaad geleverd en een gegarandeerde afnemer voor uw oogst.",
+    "adviser": "Spreek een adviseur",
+    "cta_title": "Teel camelina met Regenrate",
+    "cta_body": "Zaad geleverd door Regenrate, teeltbegeleiding het hele seizoen en een aankoopprijs die vóór het zaaien vastligt, met een gegarandeerde afnemer voor uw oogst.",
+    "discover": "Ontdek Regenrate",
+    "privacy": "Privacybeleid",
+    "contact": "Contact",
+    "entity": "Regenrate is een handelsnaam van FarmOn B.V."
+  },
+  "de": {
+    "guide": "Leindotter-Anbauratgeber",
+    "announce": "Leindottersaatgut gestellt und ein garantierter Abnehmer für Ihre Ernte.",
+    "adviser": "Mit einem Berater sprechen",
+    "cta_title": "Leindotter anbauen mit Regenrate",
+    "cta_body": "Saatgut von Regenrate, agronomische Begleitung über die ganze Saison und ein Abnahmepreis, der vor der Aussaat feststeht, mit einem garantierten Abnehmer für Ihre Ernte.",
+    "discover": "Regenrate entdecken",
+    "privacy": "Datenschutz",
+    "contact": "Kontakt",
+    "entity": "Regenrate ist ein Handelsname der FarmOn B.V."
+  }
+} -%}
+{{- (s[loc] if loc in s else s["en"])[key] -}}
+{%- endmacro -%}

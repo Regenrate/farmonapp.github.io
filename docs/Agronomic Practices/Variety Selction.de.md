@@ -1,6 +1,10 @@
+---
+title: Sortenauswahl
+description: Erfahren Sie mehr über Winter- und Frühjahrssorten von Leindotter und die Züchtung von Leindotter.
+---
 # Sortenauswahl
 
-Die Auswahl der richtigen Sorte für die richtige Situation ist entscheidend für den Erfolg. Oftmals kann die Verfügbarkeit von Saatgut jedoch zu einem Engpass für Produzenten führen, insbesondere für diejenigen, die größere Mengen benötigen. Es ist auch wichtig, den Unterschied zwischen Winter- und Frühlingssorten von Leindotter zu kennen. Im Folgenden haben wir einige der vielen verfügbaren Sorten aufgelistet, die auf dem Markt und in der Forschung üblich sind. Es wird viel Arbeit geleistet und neue Sorten werden veröffentlicht, einige von öffentlichen Quellen, aber viele von privaten Unternehmen.
+In den Programmen von Regenrate stellt Regenrate das Saatgut bereit und wählt die Sorte aus, zum Beispiel eine frühe Sorte für die Sommerzwischenfrucht. Die Auswahl der richtigen Sorte für die richtige Situation ist entscheidend für den Erfolg. Oftmals kann die Verfügbarkeit von Saatgut jedoch zu einem Engpass für Produzenten führen, insbesondere für diejenigen, die größere Mengen benötigen. Es ist auch wichtig, den Unterschied zwischen Winter- und Frühlingssorten von Leindotter zu kennen. Im Folgenden haben wir einige der vielen verfügbaren Sorten aufgelistet, die auf dem Markt und in der Forschung üblich sind. Es wird viel Arbeit geleistet und neue Sorten werden veröffentlicht, einige von öffentlichen Quellen, aber viele von privaten Unternehmen.
 
 ## Winter Leindotter
 
@@ -25,15 +29,15 @@ Frühjahrs-Leindotter sind Sorten, die keine bestimmten Kältestunden benötigen
 - **Sorten**:
 Omega, Sustainable Oils LLC, gezüchtet für hohen Ölgehalt und Anpassungsfähigkeit an eine Vielzahl von Umgebungen.
 Midas, 2013, Montana State University, gezüchtet für hohen Ölgehalt und besonders hohe Anpassungsfähigkeit an Trockenbedingungen.
-Joelle, 2009, Gezüchtet für hohen Ölgehalt und Wachstum in einer Vielzahl von Umgebungen, zeigt sich in einigen Forschungen auch als Wintertyp.
+Joëlle, 2009, Gezüchtet für hohen Ölgehalt und Wachstum in einer Vielzahl von Umgebungen, zeigt sich in einigen Forschungen auch als Wintertyp.
 Ligena, 1990er Jahre, aus Deutschland freigegeben, eine ältere traditionelle Sorte.
 Calena, 1990er Jahre, aus Deutschland freigegeben, eine ältere traditionelle Sorte.
 Celine, Innovafeed, hohe Anpassungsfähigkeit an verschiedene Klimazonen und Ölproduktion.
 
-- **Andere Frühjahrs-Sorten**: Robinson(USA), Blaine Creek(USA), Gold of Pleasure(?), Lindo(?), CS005(CAN), CS006(CAN), Urkrajinskij(RUS), Soledo(?), Morgesonne(AUS), Zaraja Socialisma(RUS), Vinimik 17(?), Suneson(USA), CO54-97(USA), CO56(USA), Boa(USA), Pronghorn(USA), Columbia(?), Cheyenne(USA), Shoshone(USA), Borowska(POL), Grodziska(POL), Sortandinskij(POL), Omskij Mestnyj(RUS), Sortandinkij(RUS), Zavolzkij(RUS), Kirgizskij(KGZ)
+- **Andere Frühjahrs-Sorten**: Robinson(USA), Blaine Creek(USA), Lindo, CS005(CAN), CS006(CAN), Urkrajinskij(RUS), Soledo, Morgesonne(AUS), Zaraja Socialisma(RUS), Vinimik 17, Suneson(USA), CO54-97(USA), CO56(USA), Boa(USA), Pronghorn(USA), Columbia, Cheyenne(USA), Shoshone(USA), Borowska(POL), Grodziska(POL), Sortandinskij(POL), Omskij Mestnyj(RUS), Zavolzkij(RUS), Kirgizskij(KGZ)
 
 ## Züchtung
 
 Es gibt viel Züchtungsarbeit an Leindotter zu erledigen, und es gibt viele, die sowohl öffentlich als auch privat daran arbeiten. Es gibt mehrere gemeinsame Ziele von Züchtungsprojekten wie erhöhte Samengröße, erhöhter Ölgehalt, Ölqualität und kürzere Reifezeit. Einige der öffentlichen Züchtungen zielen auf eine bessere Winteranpassungsfähigkeit für Zwischenfruchtmischungen und Anpassungsfähigkeit an verschiedene Klimazonen ab. Private Züchtungsprojekte konzentrieren sich tendenziell auf die Ölproduktivität, den Ölgehalt, kürzere Wachstumsperioden und größere Samen. Es gibt widersprüchliche Beweise dafür, dass mit einer Vergrößerung der Samengröße die Ölqualität abnimmt. Das Potenzial zur Verbesserung von Leindotter als Kulturpflanze ist groß, wobei sowohl moderne Züchtungstechniken als auch CRISPR-Cas-Methoden eingesetzt werden.
 
-Es wurde gezeigt, dass Leindotter sich nicht mit anderen Brassica-Sorten kreuzt. Es kreuzt sich jedoch mit den Wildtypen C. alyssum und C. microcarpa, was sich als nützlich für die allgemeine Verbesserung der Genetik für die Züchtung von Leindotter erweisen könnte. [Berti, 2016](https://doi.org/10.1016/j.indcrop.2016.09.034) Leindotter ist autogam, mit wenig Fremdbestäubung, was die Reinzucht zur verwendeten Züchtungsmethode für die Sortenwahl macht.
+Es wurde gezeigt, dass Leindotter sich nicht mit anderen Brassica-Arten kreuzt. Es kreuzt sich jedoch mit den Wildtypen C. alyssum und C. microcarpa, was sich als nützlich für die allgemeine Verbesserung der Genetik für die Züchtung von Leindotter erweisen könnte. [Berti, 2016](https://doi.org/10.1016/j.indcrop.2016.09.034) Leindotter ist autogam, mit wenig Fremdbestäubung, was die Reinzucht zur verwendeten Züchtungsmethode für die Sortenwahl macht.

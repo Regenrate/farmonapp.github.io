@@ -94,4 +94,4 @@ De groeipatronen van camelina worden ook beïnvloed door plantdiepte en timing:
 
 De eerste bevindingen van deze proef onderstrepen de complexiteit en het potentieel van camelina als wintergewas. Het project zal deze trends blijven monitoren en uitgebreidere gegevens verzamelen gedurende de tweejarige duur. Deze gegevens zullen waardevol zijn voor het informeren van best practices in zaaitiming, hoeveelheden en dieptes, aangepast aan verschillende vochtomstandigheden.
 
-Voor boeren en landbouwbelanghebbenden kunnen deze inzichten helpen bij het nemen van beslissingen over het integreren van camelina in gewasrotaties, het waarborgen van de gezondheid van de bodem en het optimaliseren van vochtbenutting. Houd onze website en evenementen in de gaten voor verdere updates naarmate de studie vordert.
+Voor boeren en landbouwbelanghebbenden kunnen deze inzichten helpen bij het nemen van beslissingen over het integreren van camelina in gewasrotaties, het waarborgen van de gezondheid van de bodem en het optimaliseren van vochtbenutting. Houd de website en evenementen van Farming Smarter in de gaten voor verdere updates naarmate de studie vordert.

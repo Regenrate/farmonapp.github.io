@@ -4,4 +4,6 @@ description: Saiba mais sobre os pagamentos da Política Agrícola Comum (PAC) e
 ---
 # Pagamentos da PAC
 
-Esta seção ainda está em desenvolvimento. Por favor, volte mais tarde para atualizações.
+A camelina é cultivada como cultura intermediária, entre duas culturas principais alimentares, e nunca deve ser declarada como cultura principal na PAC.
+
+- **Cultura intermediária de inverno**: o pagamento da sua colheita exige os seus documentos da PAC (declaração PAC, plano de culturas e prova de semeadura), que mostrem que a camelina foi cultivada como cultura intermediária entre duas culturas principais alimentares.

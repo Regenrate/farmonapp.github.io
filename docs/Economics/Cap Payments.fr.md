@@ -4,4 +4,6 @@ description: Découvrez les paiements de la Politique Agricole Commune (PAC) et 
 ---
 # Paiements PAC
 
-Cette section est encore en cours de développement. Veuillez revenir plus tard pour les mises à jour.
+La caméline est cultivée en interculture, entre deux cultures principales alimentaires, et ne doit jamais être déclarée comme culture principale à la PAC.
+
+- **Interculture d'hiver** : le paiement de votre récolte nécessite vos justificatifs PAC (déclaration PAC, assolement et preuve de semis), qui établissent que la caméline a été cultivée en interculture entre deux cultures principales alimentaires.

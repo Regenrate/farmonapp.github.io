@@ -1,9 +1,22 @@
 {% extends "base.html" %}
+{% import "partials/rr.html" as rr %}
+{% set rr_loc = i18n_page_locale | d(config.theme.language) | d("en") %}
 
 {% block announce %}
-<div style="text-align: center; font-family: Arial, sans-serif; color: white;">
-  <a href="https://regenrate.com" style="color: #FC8500; text-decoration: none; font-weight: bold;">
-    Sign up for our 2025 camelina campaign
-  </a>
+<div class="rr-announce">
+  {{ rr.t(rr_loc, "announce") }}
+  <a href="{{ rr.base(rr_loc) }}contact">{{ rr.t(rr_loc, "adviser") }} &rarr;</a>
 </div>
+{% endblock %}
+
+{% block content %}
+  {{ super() }}
+  <aside class="rr-cta" aria-label="Regenrate">
+    <h2>{{ rr.t(rr_loc, "cta_title") }}</h2>
+    <p>{{ rr.t(rr_loc, "cta_body") }}</p>
+    <div class="rr-cta__actions">
+      <a class="rr-btn rr-btn--primary" href="{{ rr.base(rr_loc) }}contact">{{ rr.t(rr_loc, "adviser") }}</a>
+      <a class="rr-btn rr-btn--ghost" href="{{ rr.base(rr_loc) }}">{{ rr.t(rr_loc, "discover") }}</a>
+    </div>
+  </aside>
 {% endblock %}

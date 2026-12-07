@@ -5,6 +5,8 @@ description: Una guía detallada sobre la producción de camelina en 2023, que c
 
 # Cultivar Camelina en la Granja - De la Siembra a la Cosecha
 
+*Resumen de un vídeo estadounidense de 2023 sobre Sustainable Oils en Montana. Las condiciones de Regenrate son distintas: consulta [regenrate.com](https://www.regenrate.com/es/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/bcSk3hPmlzI?si=xxdZ3lNfPU-GG6jr" title="Reproductor de video de YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>

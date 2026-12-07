@@ -5,9 +5,9 @@ description: Beneficios clave de cultivar camelina como un cultivo intermedio
 # Beneficios Clave
 
 ## Beneficios Agrícolas y Ambientales
-La camelina ofrece múltiples beneficios agrícolas y ambientales, incluyendo tolerancia a la sequía, mejora del suelo y apoyo a la biodiversidad. Su fuerte resistencia a plagas y enfermedades reduce la necesidad de insumos químicos.
+La camelina ofrece múltiples beneficios agrícolas y ambientales, incluyendo tolerancia a la sequía, mejora del suelo y apoyo a la biodiversidad. Tiene pocos problemas de enfermedades, pero las gramíneas deben controlarse con un herbicida antes del estado de 3 hojas, y en invierno hay que vigilar las babosas.
 
-- **Resistencia a la Sequía**: La camelina requiere menos agua en comparación con otras oleaginosas, lo que la hace ideal para regiones con poca lluvia o durante temporadas secas.
+- **Resistencia a la Sequía**: La camelina requiere menos agua en comparación con otras oleaginosas, lo que la hace ideal para regiones con poca lluvia o durante temporadas secas. Aun así, necesita lluvia después de la siembra para nacer.
 - **Estructuración del Suelo**: El sistema radicular ayuda a mejorar la estructura y fertilidad del suelo, contribuyendo a una mejor retención de agua y aireación.
 - **Trampa de Nitratos**: Actúa como una trampa natural de nitratos, previniendo la pérdida de nutrientes y contribuyendo a la fertilidad del suelo.
 - **Resistencia a Plagas y Enfermedades**: La camelina es altamente resistente, minimizando la necesidad de pesticidas químicos y reduciendo el impacto ambiental.
@@ -16,7 +16,7 @@ La camelina ofrece múltiples beneficios agrícolas y ambientales, incluyendo to
 ## Beneficios como Cultivo Intermedio
 La camelina puede ser utilizada como un cultivo intermedio de verano o un cultivo de cobertura, ofreciendo flexibilidad en la rotación de cultivos mientras mejora la salud del suelo y previene la erosión.
 
-- **Uso Flexible**: Puede ser cultivada como cultivo principal o de cobertura en rotación con cereales o legumbres.
-- **Salud del Suelo**: Si no se cosecha, funciona como un cultivo de cobertura altamente efectivo que previene la erosión del suelo, captura nitratos y mejora la estructura del suelo.
-- **Agricultura Sostenible**: Reemplaza los períodos de barbecho con un cultivo de cobertura productivo que mejora la tierra para la próxima temporada de siembra.
-- **Reducción de Insumos**: Requiere insumos mínimos debido a sus bajas necesidades de nutrientes y agua, haciéndola económicamente viable incluso con rendimientos ligeramente menores.
+- **Uso Flexible**: Se cultiva como cultivo intermedio cosechado entre dos cultivos principales, sola o con un cultivo acompañante como la alfalfa o el trébol.
+- **Salud del Suelo**: Mientras crece, también cubre el suelo, lo que ayuda a prevenir la erosión, capturar nitratos y mejorar la estructura del suelo.
+- **Agricultura Sostenible**: Aprovecha el periodo entre dos cultivos principales con un cultivo productivo que mejora la tierra para la próxima temporada de siembra.
+- **Reducción de Insumos**: Requiere insumos mínimos debido a sus bajas necesidades de nutrientes y agua, por lo que puede ser rentable incluso con rendimientos más bajos.

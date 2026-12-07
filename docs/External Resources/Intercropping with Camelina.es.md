@@ -4,6 +4,8 @@ description: Aprende sobre los beneficios de la intersiembra de camelina con otr
 ---
 # Explorando la Camelina: Una Nueva Perspectiva en la Producción de Diesel Renovable
 
+*Resumen de un vídeo estadounidense sobre la camelina y Sustainable Oils en Montana. Las condiciones de Regenrate son distintas: consulta [regenrate.com](https://www.regenrate.com/es/).*
+
 <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden;">
     <iframe src="https://www.youtube.com/embed/xEPVEpQ50X8?si=VIkS8MTHWuVHJq4F" title="Reproductor de video de YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;"></iframe>
 </div>
@@ -96,4 +98,4 @@ La camelina representa una frontera emergente tanto en la agricultura como en la
 
 Para los agricultores, la camelina ofrece una oportunidad emocionante para diversificar sus cultivos, mejorar la salud del suelo y participar en el movimiento de energía sostenible. A medida que la iniciativa se expande por los Estados Unidos, los esfuerzos colectivos de investigadores, agricultores y socios industriales serán fundamentales para realizar el potencial completo de la camelina.
 
-Mantente atento a más actualizaciones sobre este fascinante viaje mientras la camelina continúa haciendo olas en la búsqueda de fuentes de energía sostenibles y renovables. Si estás interesado en aprender más sobre la camelina o considerarla para tu granja, contacta a Sustainable Oils y explora las posibilidades que este notable cultivo tiene para ofrecer.
+Mantente atento a más actualizaciones sobre este fascinante viaje mientras la camelina continúa haciendo olas en la búsqueda de fuentes de energía sostenibles y renovables. ¿Cultivas en Europa? Contacta con Regenrate: cameline@regenrate.com.
