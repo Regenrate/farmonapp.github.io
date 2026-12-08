@@ -26,3 +26,5 @@ Le choix de la période de semis est l'une des décisions les plus contextuelles
 - **Caméline d'Hiver** : Semez du 1er octobre au 30 novembre, à la date prévue pour votre parcelle. Une de nos parcelles, semée le 6 novembre, a donné 1,4 t/ha. Il doit y avoir suffisamment de temps pour l'établissement des cotylédons, et de préférence pour le début de la rosette.
 
 - **Caméline de Printemps** : Le semis au printemps doit avoir lieu dès que les mauvaises herbes annuelles d'hiver peuvent être éliminées et que le sol peut être travaillé pour le semis. La nature résistante au froid de la caméline permet un semis très précoce. Des variétés de printemps semées début novembre sont testées dans notre réseau d'essais.
+
+> **Retour du terrain :** Antoine Galland, dans l'Aube, a semé la cameline par drone dans une orge sur pied, avant la moisson. [Lire le témoignage](https://www.regenrate.com/fr/field-notes/antoine-galland-aude)

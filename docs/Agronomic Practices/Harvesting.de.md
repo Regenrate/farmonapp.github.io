@@ -33,3 +33,5 @@ Die Regeln nach der Ernte unterscheiden sich zwischen dem Sommer- und dem Winter
 - **Sommerzwischenfrucht**: Regenrate übernimmt Trocknung und Reinigung, nimmt Ernten bis 25 % Feuchtigkeit an und macht keinen Abzug für Verunreinigungen.
 - **Winterzwischenfrucht**: Liefern Sie die Ernte sauber und trocken, mit höchstens 9 % Feuchtigkeit und 2 % Verunreinigungen. Lassen Sie die Feuchtigkeit innerhalb von 24 Stunden nach der Ernte von einer anerkannten Genossenschaft messen.
 - **Lagerung**: Lagern Sie Leindotter in einer gut belüfteten, trockenen Umgebung, um Schimmel oder Verderb zu verhindern.
+
+> **Aus der Praxis:** Antoine Galland (Département Aube, Frankreich) stellte den Mähdrescher wie für Raps ein und passte nur Trommel- und Gebläsedrehzahl an. [Erfahrungsbericht lesen (Englisch)](https://www.regenrate.com/field-notes/antoine-galland-aude)

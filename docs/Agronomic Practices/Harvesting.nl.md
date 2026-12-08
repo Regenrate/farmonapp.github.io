@@ -32,3 +32,5 @@ De regels na de oogst verschillen tussen het zomer- en het winterprogramma.
 
 - **Zomertussengewas**: Regenrate droogt en reinigt de oogst, accepteert tot 25% vocht en rekent geen korting voor onzuiverheden.
 - **Wintertussengewas**: Lever de oogst schoon en droog, met maximaal 9% vocht en 2% onzuiverheden. Laat het vochtgehalte binnen 24 uur na de oogst meten door een erkende coöperatie.
+
+> **Uit de praktijk:** Antoine Galland, in de Aube (Frankrijk), stelde de combine in zoals voor koolzaad en paste alleen de trommel- en windsnelheid aan. [Lees het verhaal (Engels)](https://www.regenrate.com/field-notes/antoine-galland-aude)

@@ -17,3 +17,5 @@ La camelina es un cultivo de temporada corta y tolerante a la sequía que tiene 
 ## Cultivo Intercalado
 
 - **Camelina de Invierno**: La camelina puede cultivarse simultáneamente con otros cultivos como lentejas o guisantes. No compite bien con los granos, por lo que no se recomienda intercalar con cereales. Sus vainas sí se desgranan, aunque algo menos que las de la colza, por lo que no conviene retrasar la cosecha una vez que el cultivo esté listo. Se necesita más investigación para ver otros cultivos que funcionarían intercalados con la camelina.
+
+> **Desde el campo:** Loïs Robert, en el Aube (Francia), cultivó 32 ha de camelina entre una cebada de invierno cosechada en junio y un girasol sembrado en abril del año siguiente. [Lee el testimonio](https://www.regenrate.com/es/field-notes/lo%C3%AFs-robert-aude)

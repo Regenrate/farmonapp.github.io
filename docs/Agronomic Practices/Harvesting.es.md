@@ -32,3 +32,5 @@ Las reglas tras la cosecha son distintas en el programa de verano y en el de inv
 
 - **Cultivo Intermedio de Verano**: Regenrate se encarga del secado y la limpieza, acepta hasta un 25% de humedad y no aplica penalización por impurezas.
 - **Cultivo Intermedio de Invierno**: Entrega la cosecha limpia y seca, con un máximo del 9% de humedad y del 2% de impurezas. Haz medir la humedad por una cooperativa autorizada en las 24 horas siguientes a la cosecha.
+
+> **Desde el campo:** Antoine Galland, en el Aube (Francia), ajustó la cosechadora como para la colza, cambiando solo la velocidad del cilindro y del ventilador. [Lee el testimonio](https://www.regenrate.com/es/field-notes/antoine-galland-aude)

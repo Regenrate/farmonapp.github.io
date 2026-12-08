@@ -53,3 +53,5 @@ O tempo de semeadura é uma das escolhas mais dependentes de contexto, baseadas 
 - **Camelina de Inverno**: Semeie de 1 de outubro a 30 de novembro, na data acordada para o seu campo. Um dos nossos campos, semeado em 6 de novembro, rendeu 1,4 t/ha. É necessário haver tempo suficiente para o estabelecimento dos cotilédones, e melhor para o início da roseta.
 
 - **Camelina de Primavera**: A semeadura na primavera deve ocorrer na primeira oportunidade em que as ervas daninhas anuais de inverno possam ser terminadas e o solo possa ser trabalhado para a semeadura. A natureza resistente ao frio da camelina permite uma semeadura muito precoce. Variedades de primavera semeadas no início de novembro estão sendo testadas na nossa rede de ensaios.
+
+> **Do campo:** Antoine Galland, no Aube (França), semeou a camelina por drone sobre uma cevada ainda em pé, antes da colheita do cereal. [Leia o depoimento (em inglês)](https://www.regenrate.com/field-notes/antoine-galland-aude)

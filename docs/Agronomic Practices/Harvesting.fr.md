@@ -32,3 +32,5 @@ Les règles après la récolte diffèrent entre l'interculture d'été et l'inte
 
 - **Interculture d'Été** : Regenrate prend en charge le séchage et le tri, en acceptant jusqu'à 25 % d'humidité, sans pénalité sur les impuretés.
 - **Interculture d'Hiver** : Livrez une récolte propre et sèche, avec au maximum 9 % d'humidité et 2 % d'impuretés. Faites mesurer l'humidité par une coopérative agréée dans les 24 heures suivant la récolte.
+
+> **Retour du terrain :** Antoine Galland, dans l'Aube, a réglé la moissonneuse comme pour du colza, en ajustant seulement la vitesse du batteur et du ventilateur. [Lire le témoignage](https://www.regenrate.com/fr/field-notes/antoine-galland-aude)

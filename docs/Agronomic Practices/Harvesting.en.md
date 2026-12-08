@@ -34,3 +34,5 @@ The rules after harvest differ between the summer and winter programmes.
 - **Summer Intercrop**: Regenrate dries and cleans the harvest, accepting up to 25% moisture, with no penalty for impurities.
 - **Winter Intercrop**: Deliver the harvest clean and dry, at a maximum of 9% moisture and 2% impurities. Have the moisture measured by an approved cooperative within 24 hours of harvest.
 - **Storage**: Store camelina in a well-ventilated, dry environment to prevent mould or spoilage.
+
+> **From the field:** Antoine Galland, who farms in the Aube, set the combine up as for rapeseed and only adjusted the beater and fan speed. [Read the story](https://www.regenrate.com/field-notes/antoine-galland-aude)
