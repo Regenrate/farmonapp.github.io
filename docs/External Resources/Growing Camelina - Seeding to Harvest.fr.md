@@ -49,9 +49,9 @@ La première étape du processus de culture de la cameline est l'accord de contr
 
 ##### Plantation
 
-La plantation de la cameline implique des techniques précises pour maximiser le rendement et minimiser la pression des mauvaises herbes. Les agriculteurs utilisent souvent des équipements comme le semoir à disques Pottinger pour un espacement ultra-étroit des rangs. Le placement des graines est crucial, et Sustainable Oils fournit un soutien pratique pour assurer les réglages de profondeur corrects.
+La plantation de la cameline implique des techniques précises pour maximiser le rendement et minimiser la pression des adventices. Les agriculteurs utilisent souvent du matériel comme le semoir à disques Pottinger pour un espacement ultra-étroit des rangs. Le placement des graines est crucial, et Sustainable Oils fournit un soutien pratique pour assurer les réglages de profondeur corrects.
 
-"Nous avons semé avec un espacement ultra-étroit des rangs sur cette culture afin de maximiser la production par acre et de minimiser les pressions des mauvaises herbes en remplissant vraiment la population de graines avec la cameline," explique Riley.
+"Nous avons semé avec un espacement ultra-étroit des rangs sur cette culture afin de maximiser la production par acre et de minimiser les pressions des adventices en remplissant vraiment la population de graines avec la cameline," explique Riley.
 
 En termes de préparation du sol, les agriculteurs utilisent généralement des outils de travail vertical pour incorporer l'engrais dans le sol avant la plantation. Kyle, un expert de Sustainable Oils, aide les agriculteurs à régler la profondeur de semis requise, un facteur crucial en particulier avec des graines minuscules comme la cameline.
 

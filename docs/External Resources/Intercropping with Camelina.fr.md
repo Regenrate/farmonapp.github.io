@@ -18,7 +18,7 @@ Au cœur du nord du Montana, une nouvelle aventure agricole promet de révolutio
 
 #### Présentation de la Caméline
 
-La caméline est une culture qui a le potentiel de transformer le paysage agricole, en particulier dans des régions comme le Montana. Historiquement considérée comme une mauvaise herbe en Europe, la caméline a été améliorée et sélectionnée pour améliorer ses qualités de production de graines, en faisant une candidate idéale pour la production d'énergie renouvelable.
+La caméline est une culture qui a le potentiel de transformer le paysage agricole, en particulier dans des régions comme le Montana. Historiquement considérée comme une adventice en Europe, la caméline a été améliorée et sélectionnée pour améliorer ses qualités de production de graines, en faisant une candidate idéale pour la production d'énergie renouvelable.
 
 ##### Qu'est-ce que la Caméline ?
 
@@ -38,7 +38,7 @@ Sustainable Oils mène des essais approfondis sur le terrain pour analyser diver
 
 ##### Santé du Sol et Rotation des Cultures
 
-L'introduction de la caméline dans la rotation des cultures apporte des avantages significatifs pour la santé du sol. La culture aide à la gestion des insectes et des mauvaises herbes, réduisant ainsi le besoin d'intrants chimiques. De plus, la période de semis précoce de la caméline permet aux agriculteurs de mieux utiliser leur saison de plantation printanière, en entrant en action lorsque le sol est encore froid et partiellement gelé.
+L'introduction de la caméline dans la rotation des cultures apporte des avantages significatifs pour la santé du sol. La culture aide à la gestion des insectes et des adventices, réduisant ainsi le besoin d'intrants chimiques. De plus, la période de semis précoce de la caméline permet aux agriculteurs de mieux utiliser leur saison de plantation printanière, en entrant en action lorsque le sol est encore froid et partiellement gelé.
 
 #### Le Rôle d'ExxonMobil
 
