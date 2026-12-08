@@ -14,7 +14,7 @@ La camelina es una opción de cultivo ventajosa para los agricultores que buscan
 
 - **Cultivo Resiliente:** Originaria de Europa del Este y perteneciente a la familia de la mostaza, la camelina es similar a la canola pero con una superior tolerancia a la sequía y a las heladas primaverales, lo que le permite prosperar en climas menos ideales.
 - **Corto Ciclo de Cultivo:** Cultivo intermedio de verano: de 100 a 120 días. Cultivo intermedio de invierno: siembra de octubre a noviembre, cosecha de junio a julio.
-- **Rendimientos:** Cultivo intermedio de verano: de 0.8 a 1.2 t/ha de media. Cultivo intermedio de invierno: de 1.2 a 2.0 t/ha previstas.
+- **Rendimientos:** Cultivo intermedio de verano: de 0.8 a 1.2 t/ha de media. Cultivo intermedio de invierno: alrededor de 1.2-1.4 t/ha hasta ahora.
 
 ## Flexibilidad en Rotaciones de Cultivos
 

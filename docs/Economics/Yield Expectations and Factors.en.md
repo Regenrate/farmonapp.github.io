@@ -7,7 +7,7 @@ description: Learn what yields to expect from camelina grown as an intercrop, an
 ## What to Expect
 
 - **Summer intercrop**: 0.8 to 1.2 t/ha on average.
-- **Winter intercrop**: 1.2 to 2.0 t/ha expected. One of our winter fields (variety Joëlle, sown on 6 November, harvested on 27 June) yielded 1.4 t/ha.
+- **Winter intercrop**: around 1.2-1.4 t/ha so far. One of our winter fields (sown on 6 November, harvested on 27 June) yielded 1.4 t/ha.
 
 The winter programme is still a trial phase, and our contract gives no guarantee of yield.
 

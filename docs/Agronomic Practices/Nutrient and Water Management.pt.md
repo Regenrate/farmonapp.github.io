@@ -4,11 +4,10 @@ description: Aprenda sobre as práticas de gestão de nutrientes para o cultivo 
 ---
 # Gestão de Nutrientes
 
-As necessidades de fertilização variam dependendo do programa e da cultura anterior. Após cereais, siga os limites do programa abaixo, enquanto após ervilhas, apenas 10 kg/ha podem ser necessários ou nenhuma fertilização.
+As necessidades de fertilização variam dependendo do programa e da cultura anterior. Após cereais, siga os limites do programa abaixo.
 
 - **Cultura Intermediária de Verão**: No máximo 20 unidades de N/ha (1 unidade = 1 kg de N), apenas na semeadura. Não são permitidas aplicações posteriores: alongam o ciclo e põem a colheita em risco.
 - **Cultura Intermediária de Inverno**: 0 a 40 unidades de N/ha, ajustadas ao nitrogênio residual, aplicadas no fim do inverno ou no estágio de roseta em fevereiro, conforme acordado no seu protocolo. Fósforo: 30 a 40 unidades/ha. Enxofre: 20 unidades/ha.
-- **Após Ervilhas**: A fertilização é opcional; 10 kg/ha de nitrogênio são recomendados para um início mais rápido, mas o nitrogênio residual das ervilhas geralmente é suficiente para o desenvolvimento da cultura.
 
 # Gestão da Água
 

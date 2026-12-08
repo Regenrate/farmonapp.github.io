@@ -1,6 +1,6 @@
 ---
 title: Paiements PAC
-description: Découvrez les paiements de la Politique Agricole Commune (PAC) et comment ils peuvent bénéficier aux cultivateurs de cameline.
+description: Découvrez les paiements de la Politique Agricole Commune (PAC) et comment ils peuvent bénéficier aux agriculteurs de cameline.
 ---
 # Paiements PAC
 

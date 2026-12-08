@@ -14,7 +14,7 @@ Camelina is een voordelige gewaskeuze voor boeren die op zoek zijn naar winstgev
 
 - **Veerkrachtig Gewas:** Oorspronkelijk afkomstig uit Oost-Europa en behorend tot de mosterdfamilie, lijkt camelina op koolzaad maar met superieure droogte- en vorsttolerantie in het voorjaar, waardoor het kan gedijen in minder ideale klimaten.
 - **Korte Groeiperiode:** Zomertussengewas: 100 tot 120 dagen. Wintertussengewas: gezaaid in oktober tot november, geoogst in juni tot juli.
-- **Opbrengsten:** Zomertussengewas: gemiddeld 0,8 tot 1,2 t/ha. Wintertussengewas: 1,2 tot 2,0 t/ha verwacht.
+- **Opbrengsten:** Zomertussengewas: gemiddeld 0,8 tot 1,2 t/ha. Wintertussengewas: tot nu toe ongeveer 1,2-1,4 t/ha.
 
 ## Flexibiliteit in Gewasrotaties
 

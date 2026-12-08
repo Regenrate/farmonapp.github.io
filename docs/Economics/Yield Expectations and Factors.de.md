@@ -7,7 +7,7 @@ description: Erfahren Sie, welche Erträge Sie von Leindotter als Zwischenfrucht
 ## Was Sie Erwarten Können
 
 - **Sommerzwischenfrucht**: durchschnittlich 0,8 bis 1,2 t/ha.
-- **Winterzwischenfrucht**: 1,2 bis 2,0 t/ha erwartet. Eines unserer Winterfelder (Sorte Joëlle, gesät am 6. November, geerntet am 27. Juni) brachte 1,4 t/ha.
+- **Winterzwischenfrucht**: bisher etwa 1,2-1,4 t/ha. Eines unserer Winterfelder (gesät am 6. November, geerntet am 27. Juni) brachte 1,4 t/ha.
 
 Das Winterprogramm ist noch eine Versuchsphase, und unser Vertrag garantiert keinen Ertrag.
 

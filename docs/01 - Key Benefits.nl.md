@@ -11,7 +11,7 @@ Camelina biedt meerdere landbouwkundige en milieutechnische voordelen, waaronder
 - **Bodemstructurering**: Het wortelsysteem helpt de bodemstructuur en vruchtbaarheid te verbeteren, wat bijdraagt aan betere waterretentie en beluchting.
 - **Nitraatval**: Werkt als een natuurlijke nitraatval, waardoor nutriëntenverlies wordt voorkomen en de bodemvruchtbaarheid wordt bevorderd.
 - **Resistentie tegen Plagen en Ziekten**: Camelina is zeer veerkrachtig, wat de behoefte aan chemische pesticiden minimaliseert en de milieueffecten vermindert.
-- **Ondersteuning voor Bestuivers**: De bloemen van camelina trekken bestuivers aan, wat de lokale biodiversiteit verbetert en ecosysteemdiensten ondersteunt.
+- **Ondersteuning voor Bestuivers**: De bloemen van camelina trekken bestuivers aan, wat de lokale biodiversiteit verbetert en ecosysteemdiensten ondersteunt. Omdat camelina buiten de gebruikelijke teeltkalender wordt gezaaid, bloeit het wanneer weinig andere gewassen in bloei staan: wintercamelina vroeg in het voorjaar, zomercamelina na de graanoogst. Zo vinden bestuivers nectar in periodes van het jaar waarin ze weinig anders vinden.
 
 ## Voordelen als Tussengewas
 Camelina kan worden gebruikt als tussengewas in de zomer of als dekgewas, wat flexibiliteit biedt in gewasrotatie terwijl het de bodemgezondheid verbetert en erosie voorkomt.

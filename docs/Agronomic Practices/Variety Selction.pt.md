@@ -4,37 +4,17 @@ description: Saiba mais sobre as variedades de camelina de inverno e de primaver
 ---
 # Seleção de Variedade
 
-Nos programas da Regenrate, é a Regenrate que fornece a semente e escolhe a variedade, por exemplo uma variedade precoce para a cultura intermediária de verão. A seleção da variedade certa para a situação certa é crítica para o sucesso. No entanto, muitas vezes a disponibilidade de sementes pode criar um gargalo para os produtores, especialmente aqueles que procuram quantidades maiores. Conhecer a diferença entre variedades de camelina de inverno e de primavera também é importante. Abaixo, listamos algumas das muitas variedades disponíveis comuns no mercado e na pesquisa. Há muito trabalho sendo feito e novas variedades sendo lançadas, algumas por fontes públicas, mas muitas por empresas privadas.
+Nos programas da Regenrate, é a Regenrate que fornece a semente e escolhe a variedade, por exemplo uma variedade precoce para a cultura intermediária de verão. A seleção da variedade certa para a situação certa é crítica para o sucesso. No entanto, muitas vezes a disponibilidade de sementes pode criar um gargalo para os produtores, especialmente aqueles que procuram quantidades maiores. Conhecer a diferença entre variedades de camelina de inverno e de primavera também é importante. Há muito trabalho sendo feito e novas variedades sendo lançadas, algumas por fontes públicas, mas muitas por empresas privadas.
+
+A Zuzanna é a nossa variedade mais semeada. Outras variedades estão em nossos ensaios.
 
 ## Camelina de Inverno
 
 As variedades de camelina de inverno têm a capacidade de sobreviver a temperaturas frias entrando em dormência. Elas requerem uma certa quantidade de horas de resfriamento, embora mais pesquisas sejam necessárias. Se você plantar no outono e estiver em climas do norte, deve usar uma variedade de inverno. Tendem a ser mais comumente disponíveis na América do Norte, onde o clima mais frio, o uso como cultura de cobertura e o aumento da produção para SAF aumentaram a disponibilidade de sementes de variedades de inverno.
 
-- **Variedades**:
-  - Bison, 2019, Univ. Minn., Variedade de inverno destacada pela tolerância ao frio.
-  - Britanny, 2021, Sustainable Oils LLC, tolerante ao frio e alto rendimento de óleo.
-  - Blackmore, 2022, Univ. Minn.
-  - Colden, 2016, Univ. Minn. e USDA ARS, Melhorou a tolerância ao inverno e o rendimento de sementes.
-  - MT-14, 2014, Montana State Univ., Criada para tolerância extrema ao frio.
-  - HPX-WG4-1’ (WG4), Kansas State University e USDA ARS, criada para rendimento consistente e resistência ao frio, parte de uma série híbrida.
-  - HPXWG1-35’ (WG1), Kansas State University e USDA ARS, criada de forma semelhante ao WG4.
-  - Joelle, 2009, Criada por seu alto teor de óleo e crescimento em uma diversidade de ambientes, também tem sido plantada como tipo de primavera.
-
-- **Outras Variedades de Inverno**: Maczuga(POL), Zolta(POL), Pzybrodzka(POL), Luna(POL)
-
 ## Camelina de Primavera
 
 As variedades de camelina de primavera não necessitam de uma certa quantidade de horas de frio e serão mortas por temperaturas extremas no inverno.
-
-- **Variedades**:
-  - Omega, Sustainable Oils LLC, criada para alto teor de óleo e adaptabilidade a uma variedade de ambientes.
-  - Midas, 2013, Montana State University, criada para alto teor de óleo e particularmente alta adaptabilidade a condições de sequeiro.
-  - Joëlle, 2009, Criada por seu alto teor de óleo e crescimento em uma diversidade de ambientes, também aparece como tipo de inverno em algumas pesquisas.
-  - Ligena, 1990's, lançada na Alemanha, uma variedade tradicional mais antiga.
-  - Calena, 1990's, lançada na Alemanha, uma variedade tradicional mais antiga.
-  - Celine, Innovafeed, alta adaptabilidade para diferentes climas e produção de óleo.
-
-- **Outras Variedades de Primavera**: Robinson(USA), Blaine Creek(USA), Lindo, CS005(CAN), CS006(CAN), Urkrajinskij(RUS), Soledo, Morgesonne(AUS), Zaraja Socialisma(RUS), Vinimik 17, Suneson(USA), CO54-97(USA), CO56(USA), Boa(USA), Pronghorn(USA), Columbia, Cheyenne(USA), Shoshone(USA), Borowska(POL), Grodziska(POL), Sortandinskij(POL), Omskij Mestnyj(RUS), Zavolzkij(RUS), Kirgizskij(KGZ)
 
 ## Melhoramento
 

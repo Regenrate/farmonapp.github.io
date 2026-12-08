@@ -12,7 +12,7 @@ Een ideale zaadbedvoorbereiding zorgt voor een beter contact tussen zaad en bode
 
 ## Directe Zaaihoeveelheden
 
-- **Zaaihoeveelheid**: 6 tot 8 kg/ha (6 bij gangbaar zaaien, 8 bij direct zaaien) is de aanbevolen zaaihoeveelheid, met een rijafstand tussen 12,5-15 cm. Verhoogde zaaihoeveelheden hebben niet geleid tot een hogere opbrengst.
+- **Zaaihoeveelheid**: 6 tot 8 kg/ha (6 bij gangbaar zaaien, 8 bij direct zaaien) is de aanbevolen zaaihoeveelheid, met een rijafstand tussen 12,5-15 cm. In onze proeven leverden hogere zaaihoeveelheden geen hogere opbrengst op.
 - **Diepte**: Zaai op 0 tot 1,5 cm: het zaad is heel klein en heeft weinig reserves. Pas de diepte aan op basis van de bodemvochtigheid en de verwachte weersomstandigheden.
 
 ## Uitzaai en Luchtzaaihoeveelheden
@@ -26,3 +26,5 @@ De zaaitiming is een van de meest contextafhankelijke keuzes die gemaakt moeten 
 - **Winter Camelina**: Zaai van 1 oktober tot 30 november, op de datum die voor je perceel is afgesproken. Een van onze percelen, gezaaid op 6 november, bracht 1,4 t/ha op. Er moet voldoende tijd zijn voor de vestiging van de cotyledonen, en het is beter voor het begin van de rozet.
 
 - **Voorjaars Camelina**: Zaaien in de lente moet gebeuren zodra winterannuële onkruiden kunnen worden geëlimineerd en de bodem kan worden bewerkt voor het zaaien. De koudebestendige aard van Camelina maakt zeer vroeg zaaien mogelijk. Voorjaarsrassen die begin november worden gezaaid, testen we in ons proefnetwerk.
+
+> **Uit de praktijk:** Antoine Galland, in de Aube (Frankrijk), zaaide camelina met een drone in staande gerst, vóór de graanoogst. [Lees het verhaal (Engels)](https://www.regenrate.com/field-notes/antoine-galland-aude)

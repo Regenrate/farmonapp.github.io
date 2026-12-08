@@ -16,4 +16,6 @@ La caméline est une culture de courte saison, tolérante à la sécheresse, qui
 
 ## Cultures Intercalaires
 
-- **Caméline d'Hiver** : La caméline peut être cultivée simultanément avec d'autres cultures telles que les lentilles ou les pois. Elle ne concurrence pas bien avec les céréales, il n'est donc pas conseillé de l'intercaler avec des céréales. En raison de l'absence de gousses de semences éclatantes, elle a une fenêtre de récolte plus longue et n'a pas besoin d'être fauchée en premier, mais elle peut l'être aussi. Il est nécessaire de mener davantage de recherches pour voir quelles autres cultures fonctionneraient en intercalaire avec la caméline.
+- **Caméline d'Hiver** : La caméline peut être cultivée simultanément avec d'autres cultures telles que les lentilles ou les pois. Elle ne concurrence pas bien avec les céréales, il n'est donc pas conseillé de l'intercaler avec des céréales. Les siliques de la caméline s'égrènent, un peu moins toutefois que celles du colza : ne retardez donc pas la récolte une fois la culture mûre. Il est nécessaire de mener davantage de recherches pour voir quelles autres cultures fonctionneraient en intercalaire avec la caméline.
+
+> **Retour du terrain :** Loïs Robert, dans l'Aube, a cultivé 32 ha de cameline entre une orge d'hiver récoltée en juin et un tournesol semé en avril de l'année suivante. [Lire le témoignage](https://www.regenrate.com/fr/field-notes/lo%C3%AFs-robert-aude)

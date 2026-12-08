@@ -7,7 +7,7 @@ description: Lees welke opbrengsten u kunt verwachten van camelina als tussengew
 ## Wat U Kunt Verwachten
 
 - **Zomertussengewas**: gemiddeld 0,8 tot 1,2 t/ha.
-- **Wintertussengewas**: 1,2 tot 2,0 t/ha verwacht. Een van onze winterpercelen (ras Joëlle, gezaaid op 6 november, geoogst op 27 juni) bracht 1,4 t/ha op.
+- **Wintertussengewas**: tot nu toe ongeveer 1,2-1,4 t/ha. Een van onze winterpercelen (gezaaid op 6 november, geoogst op 27 juni) bracht 1,4 t/ha op.
 
 Het winterprogramma is nog een proeffase, en ons contract garandeert geen opbrengst.
 

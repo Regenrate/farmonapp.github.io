@@ -11,7 +11,7 @@ La camelina ofrece múltiples beneficios agrícolas y ambientales, incluyendo to
 - **Estructuración del Suelo**: El sistema radicular ayuda a mejorar la estructura y fertilidad del suelo, contribuyendo a una mejor retención de agua y aireación.
 - **Trampa de Nitratos**: Actúa como una trampa natural de nitratos, previniendo la pérdida de nutrientes y contribuyendo a la fertilidad del suelo.
 - **Resistencia a Plagas y Enfermedades**: La camelina es altamente resistente, minimizando la necesidad de pesticidas químicos y reduciendo el impacto ambiental.
-- **Apoyo a Polinizadores**: Las flores de la camelina atraen a los polinizadores, mejorando la biodiversidad local y apoyando los servicios ecosistémicos.
+- **Apoyo a Polinizadores**: Las flores de la camelina atraen a los polinizadores, mejorando la biodiversidad local y apoyando los servicios ecosistémicos. Como se siembra fuera del calendario de cultivo habitual, la camelina florece cuando pocos otros cultivos están en flor: la camelina de invierno a principios de primavera y la de verano después de la cosecha del cereal. Ofrece néctar a los polinizadores en épocas del año en las que encuentran poco más.
 
 ## Beneficios como Cultivo Intermedio
 La camelina puede ser utilizada como un cultivo intermedio de verano o un cultivo de cobertura, ofreciendo flexibilidad en la rotación de cultivos mientras mejora la salud del suelo y previene la erosión.

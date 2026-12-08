@@ -29,7 +29,7 @@ El diésel renovable, derivado del aceite de camelina, es casi un reemplazo dire
 
 ##### Tolerancia a la Sequía y Potencial de Ingresos
 
-Una de las características destacadas de la camelina es su impresionante tolerancia a la sequía. Esta característica se observó notablemente en Montana durante la sequía de 2021, cuando la camelina superó a otros cultivos con un potencial de rendimiento de hasta 2 toneladas por hectárea. Los agricultores también se benefician de la capacidad de la camelina para reemplazar acres en barbecho o inactivos en las rotaciones de cultivos, proporcionando así una fuente adicional de ingresos. El contenido de aceite en cada cosecha constituye aproximadamente el 38-42% del rendimiento total, y la biomasa restante se puede utilizar como alimento para el ganado.
+Una de las características destacadas de la camelina es su impresionante tolerancia a la sequía. Los agricultores también se benefician de la capacidad de la camelina para reemplazar acres en barbecho o inactivos en las rotaciones de cultivos, proporcionando así una fuente adicional de ingresos. El contenido de aceite en cada cosecha constituye aproximadamente el 38-42% del rendimiento total, y la biomasa restante se puede utilizar como alimento para el ganado.
 
 #### Sustainable Oils: El Catalizador para el Cultivo de Camelina
 
@@ -57,7 +57,7 @@ En términos de preparación del suelo, los agricultores suelen usar herramienta
 
 ##### Fertilización
 
-La aplicación de fertilizantes juega un papel vital en la salud y el rendimiento de la camelina. Los primeros signos de deficiencia de nitrógeno en el cultivo pueden afectar su desarrollo. Una aplicación equilibrada de alrededor de 10 kg de nitrógeno en el momento de la siembra es típica, aunque pueden ser necesarias aplicaciones posteriores según las condiciones del cultivo.
+La aplicación de fertilizantes juega un papel vital en la salud y el rendimiento de la camelina. Los primeros signos de deficiencia de nitrógeno en el cultivo pueden afectar su desarrollo.
 
 ##### Cosecha
 

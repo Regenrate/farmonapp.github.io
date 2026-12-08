@@ -16,4 +16,6 @@ A camelina é uma cultura de curta estação e tolerante à seca, que possui bi�
 
 ## Intercultura
 
-- **Camelina de Inverno**: A camelina pode ser cultivada simultaneamente com outras culturas, como lentilhas ou ervilhas. Ela não compete bem com grãos, por isso não é aconselhável intercalar com cereais. Devido à sua falta de vagens de sementes que se quebram, tem uma janela de colheita mais longa e não precisa ser ceifada primeiro, mas também pode ser. Mais pesquisas são necessárias para ver outras culturas que funcionariam intercaladas com a camelina.
+- **Camelina de Inverno**: A camelina pode ser cultivada simultaneamente com outras culturas, como lentilhas ou ervilhas. Ela não compete bem com grãos, por isso não é aconselhável intercalar com cereais. Suas vagens se abrem e soltam as sementes, embora um pouco menos que as da canola, por isso não atrase a colheita quando a cultura estiver pronta. Mais pesquisas são necessárias para ver outras culturas que funcionariam intercaladas com a camelina.
+
+> **Do campo:** Loïs Robert, no Aube (França), cultivou 32 ha de camelina entre uma cevada de inverno colhida em junho e um girassol semeado em abril do ano seguinte. [Leia o depoimento (em inglês)](https://www.regenrate.com/field-notes/lo%C3%AFs-robert-aude)

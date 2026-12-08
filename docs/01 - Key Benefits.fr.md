@@ -11,7 +11,7 @@ La caméline offre de multiples avantages agricoles et environnementaux, y compr
 - **Structuration du Sol**: Le système racinaire aide à améliorer la structure et la fertilité du sol, contribuant à une meilleure rétention d'eau et aération.
 - **Piège à Nitrates**: Agit comme un piège à nitrates naturel, empêchant la perte de nutriments et contribuant à la fertilité du sol.
 - **Résistance aux Ravageurs et Maladies**: La caméline est très résiliente, minimisant le besoin de pesticides chimiques et réduisant l'impact environnemental.
-- **Soutien aux Pollinisateurs**: Les fleurs de la caméline attirent les pollinisateurs, améliorant la biodiversité locale et soutenant les services écosystémiques.
+- **Soutien aux Pollinisateurs**: Les fleurs de la caméline attirent les pollinisateurs, améliorant la biodiversité locale et soutenant les services écosystémiques. Comme elle est semée en dehors du calendrier cultural habituel, la caméline fleurit quand peu d'autres cultures sont en fleur : la caméline d'hiver tôt au printemps, la caméline d'été après la moisson des céréales. Elle offre du nectar aux pollinisateurs à des périodes de l'année où ils trouvent peu d'autres ressources.
 
 ## Avantages de la Culture Intermédiaire
 La caméline peut être utilisée comme culture intermédiaire d'été ou comme culture de couverture, offrant une flexibilité dans la rotation des cultures tout en améliorant la santé des sols et en prévenant l'érosion.

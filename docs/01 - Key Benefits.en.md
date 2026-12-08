@@ -11,7 +11,7 @@ Camelina provides multiple agricultural and environmental benefits, including dr
 - **Soil Structuring**: The root system helps to improve soil structure and fertility, contributing to better water retention and aeration.
 - **Nitrate Trap**: Acts as a natural nitrate trap, preventing nutrient loss and contributing to soil fertility.
 - **Pest and Disease Resistance**: Camelina is highly resilient, minimising the need for chemical pesticides and reducing environmental impact.
-- **Pollinator Support**: Camelina’s flowers attract pollinators, enhancing local biodiversity and supporting ecosystem services. Camelina blooms much earlier than other species providing a nectar source at a crucial time of year.
+- **Pollinator Support**: Camelina’s flowers attract pollinators, enhancing local biodiversity and supporting ecosystem services. Because it is sown outside the usual cropping calendar, camelina flowers when few other crops are in bloom: winter camelina early in spring, summer camelina after the cereal harvest. It gives pollinators nectar at times of year when they find little else.
 
 ## Intermediate Crop Benefits
 Camelina can be used as an intermediate summer crop or a cover crop, offering flexibility in crop rotation while improving soil health and preventing erosion.

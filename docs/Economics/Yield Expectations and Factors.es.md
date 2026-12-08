@@ -7,7 +7,7 @@ description: Descubre qué rendimientos esperar de la camelina cultivada como cu
 ## Qué Esperar
 
 - **Cultivo intermedio de verano**: de 0.8 a 1.2 t/ha de media.
-- **Cultivo intermedio de invierno**: de 1.2 a 2.0 t/ha previstas. Una de nuestras parcelas de invierno (variedad Joëlle, sembrada el 6 de noviembre y cosechada el 27 de junio) rindió 1.4 t/ha.
+- **Cultivo intermedio de invierno**: alrededor de 1.2-1.4 t/ha hasta ahora. Una de nuestras parcelas de invierno (sembrada el 6 de noviembre y cosechada el 27 de junio) rindió 1.4 t/ha.
 
 El programa de invierno sigue siendo una fase de ensayo, y nuestro contrato no garantiza ningún rendimiento.
 
