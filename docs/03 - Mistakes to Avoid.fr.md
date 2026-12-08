@@ -4,7 +4,7 @@ description: Erreurs courantes à éviter lors de la culture de la caméline
 ---
 # Erreurs à Éviter
 
-- **Azote Tardif**: En interculture d'été, apportez au maximum 20 unités d'azote/ha, au semis uniquement ; les apports tardifs allongent le cycle et mettent la récolte en risque. En interculture d'hiver, suivez la fertilisation prévue dans votre protocole.
+- **Azote Tardif**: En interculture d'été, apportez au maximum 20 unités d'azote/ha, au semis uniquement ; les apports tardifs allongent le cycle et mettent la récolte en risque. En interculture d'hiver, suivez votre plan prévisionnel de fertilisation.
 - **Mauvaise Gestion des Adventices**: Ne pas gérer les adventices avant le semis peut entraîner une concurrence et des rendements réduits. Assurez-vous que les champs sont exempts de graminées et de adventices à feuilles larges avant de planter, et ne faites pas l'impasse sur l'anti-graminées avant le stade 3 feuilles.
 - **Labour Profond**: Une sur-culture du sol peut épuiser l'humidité et perturber la structure du sol. Préservez l'humidité du sol : choisissez la méthode de semis au cas par cas avec notre équipe.
 - **Semis Après la Date Limite**: Interculture d'été : semis au plus tard le 1er juillet. Interculture d'hiver : semis dans la fenêtre prévue pour votre parcelle, entre le 1er octobre et le 30 novembre. Un semis tardif met la récolte en risque.

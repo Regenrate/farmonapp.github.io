@@ -18,5 +18,5 @@ La caméline peut être utilisée comme culture intermédiaire d'été ou comme 
 
 - **Utilisation Flexible**: Cultivée comme interculture récoltée entre deux cultures principales, seule ou associée à une plante compagne comme la luzerne ou le trèfle.
 - **Santé du Sol**: Pendant sa croissance, elle couvre aussi le sol, ce qui aide à limiter l'érosion, capter les nitrates et améliorer la structure du sol.
-- **Agriculture Durable**: Valorise la période d'interculture entre deux cultures principales avec une culture productive qui améliore la terre pour la prochaine saison de plantation.
-- **Intrants Réduits**: Nécessite des intrants minimaux en raison de ses faibles besoins en nutriments et en eau, elle peut donc être rentable même avec des rendements plus faibles.
+- **Agriculture Durable**: Valorise la période d'interculture par sa productivité, et sa racine pivotante structure le sol.
+- **Intrants Réduits**: Nécessite peu d'intrants en raison de ses faibles besoins en nutriments et en eau.

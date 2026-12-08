@@ -39,12 +39,9 @@ A forma de lidar com a palha e o restolho depende das suas práticas, do seu equ
 - **Profundidade**: Semeie a 0-1,5 cm: a semente é muito pequena e tem poucas reservas. Ajuste a profundidade com base nas condições de umidade do solo e no clima futuro.
 - **Semeadoras**: A camelina pode ser semeada usando semeadoras padrão de grãos cereais, mas atenção cuidadosa será necessária devido ao seu pequeno tamanho de semente. Se semeadoras para sementes menores estiverem disponíveis, como as encontradas em semeadoras de plantio direto, elas são ideais.
 
-## Taxas de Semeadura a Lanço e Aérea
+## Semeadura com Drone
 
-A camelina pode ser semeada a lanço e isso tem sido feito com sucesso. A semente leve significa que fatores como altura do semeador e condições de vento devem ser considerados para uma boa cobertura.
-
-- **Semeadura com Drone**: A semeadura com drone ou a lanço usa 10 kg/ha, em um campo limpo e com chuva provável após a semeadura. É possível até uma semana antes da colheita da cultura anterior. Recomenda-se uma leve incorporação.
-- **Taxa de Semeadura**: A nossa taxa para a semeadura a lanço é de 10 kg/ha. Alguns estudos mostraram resultados iguais ou melhores a lanço, portanto vale a pena considerar, pois a semeadura a lanço geralmente tem um custo mais baixo [Schillinger 2012](https://doi.org/10.1016/j.fcr.2012.02.019).
+A camelina pode ser semeada por drone a 10 kg/ha, em um campo limpo, com chuva provável após a semeadura, até uma semana antes da colheita da cultura anterior. Para um bom estabelecimento, semeie em solo bem drenado e, na semeadura com drone, sem vento, pois a semente é muito leve. Alguns estudos mostraram resultados iguais ou melhores do que a semeadura direta, e a semeadura com drone geralmente custa menos, por isso vale a pena considerá-la [Schillinger 2012](https://doi.org/10.1016/j.fcr.2012.02.019).
 
 ## Tempo de Semeadura
 

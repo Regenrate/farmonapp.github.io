@@ -15,9 +15,9 @@ La preparación ideal del lecho de semillas asegurará un mejor contacto entre l
 - **Tasa de Siembra**: de 6 a 8 kg/ha (6 en siembra convencional, 8 en siembra directa) es la tasa de siembra recomendada, con un espaciamiento entre hileras de 12.5-15 cm. En nuestros ensayos, tasas de siembra más altas no aumentaron el rendimiento.
 - **Profundidad**: Siembra a 0-1.5 cm: la semilla es muy pequeña y tiene pocas reservas. Ajuste la profundidad según las condiciones de humedad del suelo y el clima próximo.
 
-## Tasas de Siembra al Voleo y Aérea
+## Siembra con Dron
 
-La camelina puede sembrarse al voleo y la siembra con dron es posible: 10 kg/ha, en una parcela limpia y con lluvia probable después de la siembra, hasta una semana antes de cosechar el cultivo anterior. La semilla liviana significa que factores como la altura del esparcidor y las condiciones del viento deben considerarse para una buena cobertura. Se recomienda una ligera incorporación. Nuestra tasa para la siembra al voleo es de 10 kg/ha. Algunos estudios han mostrado resultados iguales o mejores, por lo que vale la pena considerarlo debido a que la siembra al voleo suele ser de menor costo. (Schillinger2012).
+La camelina se puede sembrar con dron a 10 kg/ha, en una parcela limpia, con lluvia probable después de la siembra, hasta una semana antes de cosechar el cultivo anterior. Para una buena implantación, siembra en suelo bien drenado y, en la siembra con dron, sin viento, porque la semilla es muy ligera. Algunos estudios han mostrado resultados iguales o mejores que la siembra directa, y la siembra con dron suele ser más barata, por lo que vale la pena considerarla (Schillinger2012).
 
 ## Momento de la Siembra
 

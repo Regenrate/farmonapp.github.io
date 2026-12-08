@@ -18,6 +18,6 @@ A camelina é uma cultura de oleaginosas resiliente que cresce em todos os tipos
 
 - **Temperatura**: Crescimento ideal entre 10°C e 26°C (50°F–79°F).
 - **Precipitação**: Baixa a moderada; tolerante à seca uma vez estabelecida. Não tolera encharcamento.
-- **Tolerância à Geada**: Os biótipos de primavera podem suportar geadas leves e são adequados para plantio no início da primavera ou no verão. Os biótipos de inverno podem suportar temperaturas bem abaixo de zero (-29 °C). No entanto, em alguns climas, a morte no inverno foi observada, apesar da mesma variedade sobreviver em ambientes muito mais frios. A natureza da resistência ao frio ainda está sendo investigada, e a tolerância à geada de várias variedades está sendo testada na nossa rede de ensaios.
+- **Tolerância à Geada**: Os biótipos de primavera podem suportar geadas leves e são adequados para plantio no início da primavera ou no verão. Em alguns climas, a morte no inverno foi observada, apesar da mesma variedade sobreviver em ambientes muito mais frios. A natureza da resistência ao frio ainda está sendo investigada, e a tolerância à geada de várias variedades está sendo testada na nossa rede de ensaios.
 - **Estação de Crescimento**: Cultura intermediária de verão: 100 a 120 dias. Cultura intermediária de inverno: semeada de outubro a novembro, colhida de junho a julho.
 - **Tolerância à Seca**: A tolerância à seca da camelina a torna adequada para regiões semiáridas.

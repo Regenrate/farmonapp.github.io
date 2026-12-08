@@ -39,12 +39,9 @@ Wie Sie mit Stroh und Stoppeln umgehen, hängt von Ihrer Arbeitsweise, Ihrer Tec
 - **Tiefe**: Säen Sie auf 0 bis 1,5 cm: Das Saatkorn ist sehr klein und hat wenig Reserven. Passen Sie die Tiefe basierend auf den Bodenfeuchtigkeitsbedingungen und dem bevorstehenden Wetter an.
 - **Saatmaschinen**: Leindotter kann mit Standardgetreidesämaschinen gesät werden, aber aufgrund der kleinen Samengröße ist besondere Aufmerksamkeit erforderlich. Wenn Sämaschinen für kleinere Samen verfügbar sind, wie sie typischerweise bei Direktsaatmaschinen zu finden sind, sind diese ideal.
 
-## Broadcast- und Luftaussaat Raten
+## Aussaat per Drohne
 
-Leindotter kann ausgesät werden, und dies wurde erfolgreich durchgeführt. Aufgrund des leichten Samens müssen Faktoren wie Höhe des Streuers und Windbedingungen für eine gute Abdeckung berücksichtigt werden.
-
-- **Drohnenaussaat**: Für Drohnen- oder Breitsaat gelten 10 kg/ha, auf einem sauberen Feld und mit wahrscheinlichem Regen nach der Aussaat. Sie ist bis zu einer Woche vor der Ernte der Vorfrucht möglich. Eine leichte Einarbeitung wird empfohlen.
-- **Aussaatrate**: Unsere Rate für die Breitsaat liegt bei 10 kg/ha. Einige Studien haben mit Breitsaat gleiche oder bessere Ergebnisse gezeigt, daher ist sie aufgrund der normalerweise niedrigeren Kosten eine Überlegung wert [Schillinger 2012](https://doi.org/10.1016/j.fcr.2012.02.019).
+Leindotter kann per Drohne mit 10 kg/ha gesät werden, auf einem sauberen Feld, mit wahrscheinlichem Regen nach der Aussaat, bis zu einer Woche vor der Ernte der Vorfrucht. Für einen guten Feldaufgang säen Sie auf gut abgetrocknetem Boden und, bei der Drohnensaat, ohne Wind, da das Saatgut sehr leicht ist. Einige Studien haben gleiche oder bessere Ergebnisse als bei der Direktsaat gezeigt, und die Drohnensaat ist meist günstiger, daher ist sie eine Überlegung wert [Schillinger 2012](https://doi.org/10.1016/j.fcr.2012.02.019).
 
 ## Aussaatzeitpunkt
 

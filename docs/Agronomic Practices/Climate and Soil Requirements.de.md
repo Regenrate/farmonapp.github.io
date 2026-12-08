@@ -18,6 +18,6 @@ Leindotter ist eine widerstandsfähige Ölsaatenpflanze, die auf allen Bodenarte
 
 - **Temperatur**: Optimales Wachstum zwischen 10°C und 26°C (50°F–79°F).
 - **Niederschlag**: Niedriger bis mäßiger Niederschlag; trockenheitstolerant, sobald sie etabliert ist. Verträgt keine Staunässe.
-- **Frosttoleranz**: Frühlingsbiotypen können leichte Fröste überstehen und sind für frühe Frühjahrsanpflanzungen oder Sommeranpflanzungen geeignet. Winterbiotypen können Temperaturen weit unter dem Gefrierpunkt standhalten (-29 °C). In einigen Klimazonen wurde jedoch Wintersterben beobachtet, obwohl die gleiche Sorte in viel kälteren Umgebungen überlebt hat. Die Natur der Kälteresistenz wird noch untersucht, und die Frosttoleranz mehrerer Sorten wird in unserem Versuchsnetzwerk getestet.
+- **Frosttoleranz**: Frühlingsbiotypen können leichte Fröste überstehen und sind für frühe Frühjahrsanpflanzungen oder Sommeranpflanzungen geeignet. In einigen Klimazonen wurde Wintersterben beobachtet, obwohl die gleiche Sorte in viel kälteren Umgebungen überlebt hat. Die Natur der Kälteresistenz wird noch untersucht, und die Frosttoleranz mehrerer Sorten wird in unserem Versuchsnetzwerk getestet.
 - **Wachstumsperiode**: Sommerzwischenfrucht: 100 bis 120 Tage. Winterzwischenfrucht: Aussaat Oktober bis November, Ernte Juni bis Juli.
 - **Trockenheitstoleranz**: Die Trockenheitstoleranz von Leindotter macht sie für semi-aride Regionen geeignet.
