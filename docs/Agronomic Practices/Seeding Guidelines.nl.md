@@ -15,9 +15,9 @@ Een ideale zaadbedvoorbereiding zorgt voor een beter contact tussen zaad en bode
 - **Zaaihoeveelheid**: 6 tot 8 kg/ha (6 bij gangbaar zaaien, 8 bij direct zaaien) is de aanbevolen zaaihoeveelheid, met een rijafstand tussen 12,5-15 cm. In onze proeven leverden hogere zaaihoeveelheden geen hogere opbrengst op.
 - **Diepte**: Zaai op 0 tot 1,5 cm: het zaad is heel klein en heeft weinig reserves. Pas de diepte aan op basis van de bodemvochtigheid en de verwachte weersomstandigheden.
 
-## Uitzaai en Luchtzaaihoeveelheden
+## Zaaien met een Drone
 
-Camelina kan worden uitgestrooid en zaaien met een drone is mogelijk: 10 kg/ha, op een schoon perceel en met kans op regen na het zaaien, tot een week vóór de oogst van het vorige gewas. Het lichte zaad betekent dat factoren zoals de hoogte van de strooier en windomstandigheden moeten worden overwogen voor een goede dekking. Lichte inwerking wordt aanbevolen. Onze hoeveelheid voor uitstrooien is 10 kg/ha. Sommige studies hebben gelijkwaardige of betere resultaten aangetoond, dus het is de moeite waard om te overwegen vanwege de doorgaans lagere kosten van uitzaai (Schillinger2012).
+Camelina kan met een drone worden gezaaid met 10 kg/ha, op een schoon perceel, met kans op regen na het zaaien, tot een week vóór de oogst van het vorige gewas. Voor een goede opkomst zaai je op goed ontwaterde grond en, bij zaaien met een drone, zonder wind, omdat het zaad erg licht is. Sommige studies hebben gelijkwaardige of betere resultaten laten zien dan direct zaaien, en zaaien met een drone is meestal goedkoper, dus het is het overwegen waard (Schillinger2012).
 
 ## Zaaitiming
 

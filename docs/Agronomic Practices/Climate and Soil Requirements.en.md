@@ -18,6 +18,6 @@ Camelina is a resilient oilseed crop that grows on all soil types, including poo
 
 - **Temperature**: Optimal growth between 10°C and 26°C (50°F–79°F).
 - **Rainfall**: Low to moderate rainfall; drought-tolerant once established. Does not tolerate waterlogging.
-- **Frost Tolerance**: Spring biotypes can withstand light frosts, and are suitable for early spring planting, or summer plantings. Winter biotypes can withstand temperatures well below freezing (-29 °C). However, in some climates winter kill has been experienced despite the same variety surviving in much colder environments. The nature of cold hardiness is still under investigation, and the frost tolerance of several varieties is being tested in our trial network.
+- **Frost Tolerance**: Spring biotypes can withstand light frosts, and are suitable for early spring planting, or summer plantings. In some climates winter kill has been experienced despite the same variety surviving in much colder environments. The nature of cold hardiness is still under investigation, and the frost tolerance of several varieties is being tested in our trial network.
 - **Growing Season**: Summer intercrop: 100 to 120 days. Winter intercrop: sown October to November, harvested June to July.
 - **Drought Tolerance**: Camelina’s drought tolerance makes it suitable for semi-arid regions.

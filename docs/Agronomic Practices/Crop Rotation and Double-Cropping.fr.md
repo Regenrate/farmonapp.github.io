@@ -1,21 +1,21 @@
 ---
-title: Rotation des Cultures et Cultures Doubles
-description: Découvrez comment la caméline s'intègre dans les rotations de cultures et les systèmes de cultures doubles pour maximiser le rendement et la rentabilité.
+title: Rotation des Cultures et Intercultures
+description: Découvrez comment la caméline s'intègre en interculture dans les rotations de cultures pour maximiser le rendement et la rentabilité.
 ---
 # Rotations des Cultures
-La caméline est une culture de courte saison, tolérante à la sécheresse, qui possède des biotypes d'hiver et de printemps. Cela offre une flexibilité et de nombreuses possibilités d'intégration dans une rotation de cultures. Elle peut être une culture principale, une culture double, une culture relais ou une culture intercalaire. Elle est également utilisée comme culture de couverture et est souvent incluse dans les mélanges de semences de cultures de couverture. L'un des plus grands intérêts est en tant que culture de couverture qui est également une culture de rente, offrant une nouvelle source de revenus pour les agriculteurs. Regenrate contractualise la caméline uniquement en interculture, entre deux cultures principales.
+La caméline est une culture de courte saison, tolérante à la sécheresse, qui possède des biotypes d'hiver et de printemps. Cela offre une flexibilité et de nombreuses possibilités d'intégration dans une rotation de cultures. Elle peut être une culture principale, une interculture, une culture relais ou une culture associée. Elle est également utilisée comme culture de couverture et est souvent incluse dans les mélanges de semences de cultures de couverture. L'un des plus grands intérêts est en tant que culture de couverture qui est également une culture de rente, offrant une nouvelle source de revenus pour les agriculteurs. Regenrate contractualise la caméline uniquement en interculture, entre deux cultures principales.
 
-## Cultures Doubles
+## Intercultures
 
-- **Caméline d'Hiver** : La caméline peut s'intégrer dans les rotations pendant les saisons où les champs sont souvent en jachère. La caméline d'hiver peut être plantée à l'automne dans les climats froids et récoltée à la fin du printemps ou au début de l'été. Elle est ensuite suivie d'une culture principale alimentaire, implantée avant le 15 juillet (par exemple du maïs).
+- **Caméline d'Hiver** : La caméline peut s'intégrer dans les rotations pendant les saisons où les champs sont nus (une jachère ne peut pas être valorisée : la réglementation l'interdit). La caméline d'hiver est implantée à l'automne sur sols ressuyés, puis suivie d'une culture principale alimentaire implantée avant le 15 juillet (par exemple du maïs).
 - **Interculture d'Été** : Semée au plus tard le 1er juillet après une orge d'hiver ou un pois, récoltée vers octobre.
 
 ## Cultures Relais
 
 - **Interculture d'Été** : La caméline peut être semée en association avec une luzerne : la caméline est récoltée et la luzerne repart ensuite. Il y a un potentiel pour d'autres cultures à être cultivées en relais avec la caméline en fonction du climat et de la saison.
 
-## Cultures Intercalaires
+## Cultures Associées
 
-- **Caméline d'Hiver** : La caméline peut être cultivée simultanément avec d'autres cultures telles que les lentilles ou les pois. Elle ne concurrence pas bien avec les céréales, il n'est donc pas conseillé de l'intercaler avec des céréales. Les siliques de la caméline s'égrènent, un peu moins toutefois que celles du colza : ne retardez donc pas la récolte une fois la culture mûre. Il est nécessaire de mener davantage de recherches pour voir quelles autres cultures fonctionneraient en intercalaire avec la caméline.
+- **Caméline d'Hiver** : La caméline peut être cultivée simultanément avec d'autres cultures telles que les lentilles ou les pois. Elle ne s'associe pas bien avec les céréales, qui la concurrencent en début de cycle ; il n'est donc pas conseillé de l'associer à des céréales. Les siliques de la caméline s'égrènent, un peu moins toutefois que celles du colza : ne retardez donc pas la récolte une fois la culture mûre. Il est nécessaire de mener davantage de recherches pour voir quelles autres cultures pourraient être associées à la caméline.
 
 > **Retour du terrain :** Loïs Robert, dans l'Aube, a cultivé 32 ha de cameline entre une orge d'hiver récoltée en juin et un tournesol semé en avril de l'année suivante. [Lire le témoignage](https://www.regenrate.com/fr/field-notes/lo%C3%AFs-robert-aude)

@@ -12,13 +12,13 @@ La caméline est un choix de culture avantageux pour les agriculteurs cherchant 
 
 ## Avantages Agronomiques
 
-- **Culture Résiliente :** Originaire d'Europe de l'Est et appartenant à la famille de la moutarde, la caméline est similaire au canola mais avec une meilleure tolérance à la sécheresse et au gel printanier, lui permettant de prospérer dans des climats moins idéaux.
+- **Culture Résiliente :** Originaire d'Europe de l'Est et appartenant à la famille des brassicacées (comme la moutarde), la caméline est similaire au colza, mais avec une meilleure tolérance à la sécheresse et au gel printanier, ce qui la rend rustique face aux aléas pédoclimatiques.
 - **Cycle de Croissance Court :** Interculture d'été : 100 à 120 jours. Interculture d'hiver : semis d'octobre à novembre, récolte de juin à juillet.
 - **Rendements :** Interculture d'été : 0,8 à 1,2 t/ha en moyenne. Interculture d'hiver : environ 1,2-1,4 t/ha jusqu'ici.
 
 ## Flexibilité dans les Rotations de Cultures
 
-- **Potentiel de Double Culture :** La caméline s'insère entre deux cultures principales : vous récoltez une culture de plus sur la même parcelle, la même année.
+- **Potentiel d'Interculture :** La caméline s'insère entre deux cultures principales : vous récoltez une culture de plus sur la même parcelle, la même année.
 - **Programmes d'Été et d'Hiver :** Deux programmes : une interculture d'été après la moisson des céréales et une interculture d'hiver avant la culture principale suivante. Interculture d'été : semis au plus tard le 1er juillet. Interculture d'hiver : semis du 1er octobre au 30 novembre.
 
 ## Aucun Investissement Supplémentaire en Matériel
@@ -28,7 +28,7 @@ La caméline est un choix de culture avantageux pour les agriculteurs cherchant 
 
 ## Santé des Sols et Gestion des Nutriments
 
-- **Recyclage des Nutriments :** La caméline aide à conserver les nutriments du sol restants des cultures précédentes et les recycle pour les cultures suivantes, favorisant des pratiques agricoles durables.
+- **Recyclage des Nutriments :** La caméline aide à limiter la fuite de nutriments durant l'interculture tout en couvrant le sol. Elle offre un couvert d'interculture récoltable et limite le développement des adventices sur la parcelle.
 
 ## Soutien et Rentabilité
 

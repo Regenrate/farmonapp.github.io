@@ -39,12 +39,9 @@ How to handle straw and stubble depends on your practices, equipment, field and 
 - **Depth**: Sow at 0 to 1.5 cm: the seed is tiny and has few reserves. Adjust depth based on soil moisture conditions and upcoming weather.
 - **Seed Drills**: Camelina can be seeded using standard cereal grain drills but careful attention will be needed due to its small seed size. If drills for smaller seeds are available such as is typically found on no till drills they are ideal. 
 
-## Broadcast and Aerial Seeding rates
+## Drone Sowing
 
-Camelina can be broadcast and it has been done successfully. The lightweight seed means factors like height of the broadcaster and wind conditions must be considered for good coverage.
-
-- **Drone Seeding**: Drone or broadcast sowing uses 10 kg/ha, on a clean field with rain likely after sowing. It is possible up to a week before the previous crop is harvested. Light incorporation is recommended.
-- **Seeding Rate**: Our rate for broadcasting is 10 kg/ha. Some studies have shown equal or better results with broadcasting, so it is worth considering as it is usually lower cost [Schillinger 2012](https://doi.org/10.1016/j.fcr.2012.02.019).
+Camelina can be sown by drone at 10 kg/ha, on a clean field, with rain likely after sowing, up to one week before the previous crop is harvested. For good establishment, sow on well-drained soil and, for drone sowing, without wind, because the seed is very light. Some studies have shown equal or better results than direct drilling, and drone sowing is usually cheaper, so it is worth considering [Schillinger 2012](https://doi.org/10.1016/j.fcr.2012.02.019).
 
 ## Seeding Timing
 

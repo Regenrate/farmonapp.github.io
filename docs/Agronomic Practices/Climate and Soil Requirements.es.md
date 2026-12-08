@@ -18,6 +18,6 @@ La camelina es un cultivo oleaginoso resistente que crece en todo tipo de suelos
 
 - **Temperatura**: Crecimiento óptimo entre 10°C y 26°C (50°F–79°F).
 - **Precipitación**: Precipitación baja a moderada; tolerante a la sequía una vez establecida. No tolera el anegamiento.
-- **Tolerancia a las Heladas**: Los biotipos de primavera pueden soportar heladas ligeras y son adecuados para la siembra a principios de primavera o en verano. Los biotipos de invierno pueden soportar temperaturas muy por debajo de cero (-29 °C). Sin embargo, en algunos climas se ha experimentado la muerte invernal a pesar de que la misma variedad sobrevive en ambientes mucho más fríos. La naturaleza de la resistencia al frío aún está en investigación, y en nuestra red de ensayos estamos probando la tolerancia a las heladas de varias variedades.
+- **Tolerancia a las Heladas**: Los biotipos de primavera pueden soportar heladas ligeras y son adecuados para la siembra a principios de primavera o en verano. En algunos climas se ha experimentado la muerte invernal a pesar de que la misma variedad sobrevive en ambientes mucho más fríos. La naturaleza de la resistencia al frío aún está en investigación, y en nuestra red de ensayos estamos probando la tolerancia a las heladas de varias variedades.
 - **Temporada de Crecimiento**: Cultivo intermedio de verano: de 100 a 120 días. Cultivo intermedio de invierno: siembra de octubre a noviembre, cosecha de junio a julio.
 - **Tolerancia a la Sequía**: La tolerancia a la sequía de la camelina la hace adecuada para regiones semiáridas.

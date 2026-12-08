@@ -10,14 +10,14 @@ La caméline peut être semée en utilisant des semoirs à grains standards, mai
 
 Une préparation idéale du lit de semences assurera un meilleur contact graine-sol pour cette culture semée superficiellement. Cependant, le semis dans une diversité de sols a prouvé son succès en raison de sa plasticité.
 
-## Dose de Semis en Semis Direct
+## Densité de Semis en Semis Direct
 
-- **Dose de Semis** : 6 à 8 kg/ha (6 en semis conventionnel, 8 en semis direct) est la dose de semis recommandée, avec un espacement entre les rangs de 12,5-15 cm. Dans nos essais, des doses de semis plus élevées n'ont pas augmenté le rendement.
+- **Densité de Semis** : 6 à 8 kg/ha (6 en semis conventionnel, 8 en semis direct) est la densité de semis recommandée, avec un espacement entre les rangs de 12,5-15 cm. Dans nos essais, des densités de semis plus élevées n'ont pas augmenté le rendement.
 - **Profondeur** : Semez entre 0 et 1,5 cm : la graine est très petite et a peu de réserves. Ajustez la profondeur en fonction des conditions d'humidité du sol et des prévisions météorologiques.
 
-## Semis à la Volée et Semis par Drone
+## Semis par Drone
 
-La caméline peut être semée à la volée et le semis par drone est possible : 10 kg/ha, sur une parcelle propre et avec une pluie probable après le semis, jusqu'à une semaine avant la récolte de la culture précédente. La légèreté des graines signifie que des facteurs comme la hauteur du diffuseur et les conditions de vent doivent être pris en compte pour une bonne couverture. Une légère incorporation est recommandée. Notre dose pour le semis à la volée est de 10 kg/ha. Certaines études ont montré des résultats égaux ou meilleurs, il est donc intéressant de considérer cette méthode car le semis à la volée est généralement moins coûteux. (Schillinger2012).
+La caméline peut être semée par drone à 10 kg/ha, sur une parcelle propre, avec une pluie probable après le semis, jusqu'à une semaine avant la récolte de la culture précédente. Pour une bonne qualité de semis, semez sur sol ressuyé et, en semis par drone, sans vent, en raison du faible poids de la semence. Certaines études ont montré des résultats égaux ou meilleurs qu'en semis direct, et le semis par drone est généralement moins coûteux : cette méthode mérite donc d'être envisagée (Schillinger2012).
 
 ## Période de Semis
 
