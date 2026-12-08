@@ -11,7 +11,7 @@ Leindotter bietet zahlreiche landwirtschaftliche und ökologische Vorteile, daru
 - **Bodenstrukturierung**: Das Wurzelsystem hilft, die Bodenstruktur und -fruchtbarkeit zu verbessern, was zu einer besseren Wasserretention und Belüftung beiträgt.
 - **Nitratfalle**: Fungiert als natürliche Nitratfalle, verhindert Nährstoffverlust und trägt zur Bodenfruchtbarkeit bei.
 - **Schädlings- und Krankheitsresistenz**: Leindotter ist sehr widerstandsfähig, wodurch der Bedarf an chemischen Pestiziden minimiert und die Umweltbelastung reduziert wird.
-- **Unterstützung von Bestäubern**: Leindotters Blüten ziehen Bestäuber an, fördern die lokale Biodiversität und unterstützen Ökosystemdienstleistungen. Leindotter blüht viel früher als andere Arten und bietet zu einer entscheidenden Jahreszeit eine Nektarquelle.
+- **Unterstützung von Bestäubern**: Leindotters Blüten ziehen Bestäuber an, fördern die lokale Biodiversität und unterstützen Ökosystemdienstleistungen. Da er außerhalb des üblichen Anbaukalenders gesät wird, blüht Leindotter, wenn kaum andere Kulturen blühen: Winter-Leindotter früh im Frühjahr, Sommer-Leindotter nach der Getreideernte. So finden Bestäuber Nektar zu Zeiten, in denen sie sonst wenig finden.
 
 ## Vorteile als Zwischenfrucht
 Leindotter kann als Zwischenkultur im Sommer oder als Deckfrucht verwendet werden und bietet Flexibilität in der Fruchtfolge, während es die Bodengesundheit verbessert und Erosion verhindert.

@@ -12,7 +12,7 @@ La preparación ideal del lecho de semillas asegurará un mejor contacto entre l
 
 ## Tasas de Siembra Directa
 
-- **Tasa de Siembra**: de 6 a 8 kg/ha (6 en siembra convencional, 8 en siembra directa) es la tasa de siembra recomendada, con un espaciamiento entre hileras de 12.5-15 cm. Aumentar las tasas de siembra no ha llevado a un aumento en el rendimiento.
+- **Tasa de Siembra**: de 6 a 8 kg/ha (6 en siembra convencional, 8 en siembra directa) es la tasa de siembra recomendada, con un espaciamiento entre hileras de 12.5-15 cm. En nuestros ensayos, tasas de siembra más altas no aumentaron el rendimiento.
 - **Profundidad**: Siembra a 0-1.5 cm: la semilla es muy pequeña y tiene pocas reservas. Ajuste la profundidad según las condiciones de humedad del suelo y el clima próximo.
 
 ## Tasas de Siembra al Voleo y Aérea

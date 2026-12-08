@@ -29,7 +29,7 @@ Erneuerbarer Diesel, der aus Leindotter-Öl gewonnen wird, ist nahezu ein direkt
 
 ##### Dürretoleranz und Ertragspotenzial
 
-Eine der herausragenden Eigenschaften von Leindotter ist ihre beeindruckende Dürretoleranz. Diese Eigenschaft wurde besonders in Montana während der Dürre im Jahr 2021 beobachtet, als Leindotter andere Kulturen mit einem Ertragspotenzial von bis zu 2 Tonnen pro Hektar übertraf. Landwirte profitieren auch von der Fähigkeit von Leindotter, brachliegende oder ungenutzte Flächen in Fruchtfolgen zu ersetzen, wodurch eine zusätzliche Einnahmequelle entsteht. Der Ölgehalt jeder Ernte macht etwa 38-42% des Gesamtertrags aus, wobei die verbleibende Biomasse als Viehfutter verwendet werden kann.
+Eine der herausragenden Eigenschaften von Leindotter ist ihre beeindruckende Dürretoleranz. Landwirte profitieren auch von der Fähigkeit von Leindotter, brachliegende oder ungenutzte Flächen in Fruchtfolgen zu ersetzen, wodurch eine zusätzliche Einnahmequelle entsteht. Der Ölgehalt jeder Ernte macht etwa 38-42% des Gesamtertrags aus, wobei die verbleibende Biomasse als Viehfutter verwendet werden kann.
 
 #### Sustainable Oils: Der Katalysator für den Leindotter-Anbau
 
@@ -57,7 +57,7 @@ In Bezug auf die Bodenvorbereitung verwenden Landwirte typischerweise vertikale 
 
 ##### Düngung
 
-Die Düngerausbringung spielt eine entscheidende Rolle für die Gesundheit und den Ertrag von Leindotter. Frühzeitige Anzeichen von Stickstoffmangel in der Kultur können sich auf deren Entwicklung auswirken. Eine ausgewogene Ausbringung von etwa 10 kg Stickstoff zum Zeitpunkt der Aussaat ist typisch, obwohl nachfolgende Anwendungen je nach Kulturbedingungen erforderlich sein können.
+Die Düngerausbringung spielt eine entscheidende Rolle für die Gesundheit und den Ertrag von Leindotter. Frühzeitige Anzeichen von Stickstoffmangel in der Kultur können sich auf deren Entwicklung auswirken.
 
 ##### Ernte
 

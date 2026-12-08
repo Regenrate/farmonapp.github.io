@@ -29,7 +29,7 @@ Hernieuwbare diesel, afgeleid van camelina-olie, is bijna een directe vervanging
 
 ##### Droogtetolerantie en Inkomenspotentieel
 
-Een van de opvallende kenmerken van camelina is de indrukwekkende droogtetolerantie. Dit kenmerk werd met name waargenomen in Montana tijdens de droogte van 2021, toen camelina andere gewassen overtrof met een opbrengstpotentieel van maximaal 2 ton per hectare. Boeren profiteren ook van de mogelijkheid van camelina om braakliggende of ongebruikte akkers in rotatieschema's te vervangen, waardoor een extra inkomstenbron ontstaat. Het oliegehalte in elke oogst bedraagt ongeveer 38-42% van de totale opbrengst, met de resterende biomassa bruikbaar als veevoer.
+Een van de opvallende kenmerken van camelina is de indrukwekkende droogtetolerantie. Boeren profiteren ook van de mogelijkheid van camelina om braakliggende of ongebruikte akkers in rotatieschema's te vervangen, waardoor een extra inkomstenbron ontstaat. Het oliegehalte in elke oogst bedraagt ongeveer 38-42% van de totale opbrengst, met de resterende biomassa bruikbaar als veevoer.
 
 #### Sustainable Oils: De katalysator voor camelina-teelt
 
@@ -57,7 +57,7 @@ Wat betreft bodemvoorbereiding gebruiken boeren doorgaans verticale bewerkingsto
 
 ##### Bemesting
 
-Bemesting speelt een essentiële rol in de gezondheid en opbrengst van camelina. Vroege tekenen van stikstoftekort in het gewas kunnen de ontwikkeling ervan beïnvloeden. Een gebalanceerde toepassing van ongeveer 10 kg stikstof tijdens het zaaien is gebruikelijk, hoewel latere toepassingen nodig kunnen zijn op basis van de gewascondities.
+Bemesting speelt een essentiële rol in de gezondheid en opbrengst van camelina. Vroege tekenen van stikstoftekort in het gewas kunnen de ontwikkeling ervan beïnvloeden.
 
 ##### Oogst
 

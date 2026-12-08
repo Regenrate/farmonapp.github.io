@@ -7,7 +7,7 @@ description: Saiba que rendimentos esperar da camelina cultivada como cultura in
 ## O Que Esperar
 
 - **Cultura intermediária de verão**: 0,8 a 1,2 t/ha em média.
-- **Cultura intermediária de inverno**: 1,2 a 2,0 t/ha esperadas. Um dos nossos campos de inverno (variedade Joëlle, semeado em 6 de novembro e colhido em 27 de junho) rendeu 1,4 t/ha.
+- **Cultura intermediária de inverno**: cerca de 1,2-1,4 t/ha até agora. Um dos nossos campos de inverno (semeado em 6 de novembro e colhido em 27 de junho) rendeu 1,4 t/ha.
 
 O programa de inverno é ainda uma fase de ensaio, e o nosso contrato não garante nenhum rendimento.
 

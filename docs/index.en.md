@@ -14,7 +14,7 @@ Camelina is an advantageous crop choice for farmers seeking profitable, sustaina
 
 - **Resilient Crop:** Originating from Eastern Europe and belonging to the mustard family, camelina is similar to canola but with superior drought and spring freezing tolerance, allowing it to thrive in less-than-ideal climates.
 - **Short Growing Season:** Summer intercrop: 100 to 120 days. Winter intercrop: sown October to November, harvested June to July.
-- **Yields:** Summer intercrop: 0.8 to 1.2 t/ha on average. Winter intercrop: 1.2 to 2.0 t/ha expected.
+- **Yields:** Summer intercrop: 0.8 to 1.2 t/ha on average. Winter intercrop: around 1.2-1.4 t/ha so far.
 
 ## Flexibility in Crop Rotations
 

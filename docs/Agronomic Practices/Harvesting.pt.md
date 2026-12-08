@@ -6,9 +6,9 @@ description: Aprenda sobre as melhores práticas para a colheita de camelina, in
 
 ## Técnicas de Colheita
 
-A camelina requer configurações de colheitadeira em baixa velocidade para evitar a perda de sementes. Pode ser necessário fazer o emalhamento se 75% das vagens estiverem amarelas.
+Regule a colheitadeira de forma parecida com a da canola, com uma velocidade de ventilador menor, para evitar a perda de sementes. Pode ser necessário fazer o emalhamento se 75% das vagens estiverem amarelas.
 
-- **Configurações da Colheitadeira**: Operar em baixa velocidade (3-4 km/h) e usar um fluxo de ar baixo para evitar a perda de sementes. As sementes de camelina são leves, então ajustes cuidadosos do ventilador são necessários.
+- **Configurações da Colheitadeira**: As sementes de camelina são leves, então ajustes cuidadosos do ventilador são necessários.
 
 ## Maturidade para Colheita
 
@@ -21,7 +21,8 @@ O momento da colheita depende do programa. Cultura intermediária de verão: col
 
 O emalhamento é opcional e normalmente não é necessário. Emalhe a camelina quando 75% das vagens estiverem amarelas para evitar a perda de sementes. Certifique-se de que os emalhes estejam bem ventilados e monitore de perto as condições climáticas.
 
-- **Quando Emalhar**: Quando 75% das vagens de camelina tiverem se tornado amarelas, a cultura está pronta para ser emalhada. Isso ocorre aproximadamente 2-3 semanas após a floração e a cultura terá cerca de 35% de umidade.
+- **Quando Emalhar**: Quando 75% das vagens de camelina tiverem se tornado amarelas, a cultura está pronta para ser emalhada.
+- **Quando Colher**: A camelina de inverno geralmente fica pronta cerca de 6-8 semanas após a floração, dependendo do clima, e é colhida com cerca de 15-20% de umidade (no máximo 25%). A camelina de verão geralmente é colhida seca; se estiver úmida, você ainda pode colhê-la com até 25% de umidade, e a Regenrate faz a secagem e a limpeza.
 - **Técnica de Emalhamento**: Corte logo abaixo das vagens mais baixas, deixando 15 a 25 cm de restolho. Isso incentiva o fluxo de ar e acelera a secagem.
 - **Pós-Emalhamento**: Colha 1 a 2 semanas após o emalhamento, sem virar a leira, e monitore de perto a chuva ou ventos fortes, que podem causar perdas por quebra das sementes.
 
@@ -29,6 +30,6 @@ O emalhamento é opcional e normalmente não é necessário. Emalhe a camelina q
 
 As regras após a colheita são diferentes no programa de verão e no de inverno.
 
-- **Cultura Intermediária de Verão**: Colha mesmo que a cultura esteja úmida, até 25% de umidade. A Regenrate seca e limpa a colheita, sem penalização por impurezas.
+- **Cultura Intermediária de Verão**: A Regenrate seca e limpa a colheita, aceitando até 25% de umidade, sem penalização por impurezas.
 - **Cultura Intermediária de Inverno**: Entregue a colheita limpa e seca, com no máximo 9% de umidade e 2% de impurezas. Mande medir a umidade por uma cooperativa aprovada nas 24 horas seguintes à colheita.
 - **Armazenamento**: Armazene a camelina em um ambiente bem ventilado e seco para evitar mofo ou deterioração.

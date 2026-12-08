@@ -11,7 +11,7 @@ A camelina proporciona múltiplos benefícios agrícolas e ambientais, incluindo
 - **Estruturação do Solo**: O sistema radicular ajuda a melhorar a estrutura e a fertilidade do solo, contribuindo para uma melhor retenção de água e aeração.
 - **Armadilha de Nitrato**: Atua como uma armadilha natural de nitrato, prevenindo a perda de nutrientes e contribuindo para a fertilidade do solo.
 - **Resistência a Pragas e Doenças**: A camelina é altamente resiliente, minimizando a necessidade de pesticidas químicos e reduzindo o impacto ambiental.
-- **Apoio aos Polinizadores**: As flores da camelina atraem polinizadores, aumentando a biodiversidade local e apoiando os serviços ecossistêmicos. A camelina floresce muito mais cedo que outras espécies, fornecendo uma fonte de néctar em um momento crucial do ano.
+- **Apoio aos Polinizadores**: As flores da camelina atraem polinizadores, aumentando a biodiversidade local e apoiando os serviços ecossistêmicos. Como é semeada fora do calendário agrícola habitual, a camelina floresce quando poucas outras culturas estão em flor: a camelina de inverno no início da primavera e a de verão após a colheita dos cereais. Ela oferece néctar aos polinizadores em épocas do ano em que eles encontram pouca coisa.
 
 ## Benefícios como Cultura Intermediária
 A camelina pode ser usada como uma cultura intermediária de verão ou como uma cultura de cobertura, oferecendo flexibilidade na rotação de culturas enquanto melhora a saúde do solo e previne a erosão.

@@ -31,13 +31,11 @@ Eine ideale Saatbettbereitung sorgt für besseren Saat-zu-Boden-Kontakt bei dies
 
 Ein richtiges Stoppelmanagement ist entscheidend für Leindotter, um einen guten Saat-zu-Boden-Kontakt sicherzustellen und Stickstoffmangel zu vermeiden.
 
-- **Vorherige**: Es ist entscheidend, Stroh von vorherigen Kulturen zu entfernen, um Stickstoffkonkurrenz zu vermeiden und einen ordnungsgemäßen Saat-zu-Boden-Kontakt zu gewährleisten.
-- **Stoppelhöhe**: Für die Direktsaat ernten Sie die vorherige Kultur so hoch wie möglich und lassen die Stoppel stehen.
-- **Strohmanagement**: Verteilen Sie leichtes Stroh oder Spreu gleichmäßig, das die Aussaat behindern könnte. Im Falle des Scheibensäens vermeiden Sie es vollständig und bevorzugen Sie Stoppelpflügen oder flache Bodenbearbeitung.
+Wie Sie mit Stroh und Stoppeln umgehen, hängt von Ihrer Arbeitsweise, Ihrer Technik, dem Feld und der Witterung ab. Ihr Regenrate-Berater hilft Ihnen, für jedes Feld die passende Wahl zu treffen.
 
 ## Direktsaat Raten
 
-- **Aussaatrate**: 6 bis 8 kg/ha (6 bei konventioneller Drillsaat, 8 bei Direktsaat) ist die empfohlene Aussaatrate, mit einem Reihenabstand von 12,5-15 cm. Erhöhte Aussaatraten haben nicht zu einem höheren Ertrag geführt.
+- **Aussaatrate**: 6 bis 8 kg/ha (6 bei konventioneller Drillsaat, 8 bei Direktsaat) ist die empfohlene Aussaatrate, mit einem Reihenabstand von 12,5-15 cm. In unseren Versuchen haben höhere Aussaatraten den Ertrag nicht erhöht.
 - **Tiefe**: Säen Sie auf 0 bis 1,5 cm: Das Saatkorn ist sehr klein und hat wenig Reserven. Passen Sie die Tiefe basierend auf den Bodenfeuchtigkeitsbedingungen und dem bevorstehenden Wetter an.
 - **Saatmaschinen**: Leindotter kann mit Standardgetreidesämaschinen gesät werden, aber aufgrund der kleinen Samengröße ist besondere Aufmerksamkeit erforderlich. Wenn Sämaschinen für kleinere Samen verfügbar sind, wie sie typischerweise bei Direktsaatmaschinen zu finden sind, sind diese ideal.
 

@@ -4,37 +4,17 @@ description: Learn about winter and spring camelina varieties and camelina breed
 ---
 # Variety Selection
 
-In Regenrate programmes, Regenrate supplies the seed and picks the variety, for example an early variety for the summer intercrop. The selection of the right variety for the right situation is critical for success. However, often seed availability can create a bottleneck for producers, especially those looking for larger quantities. Knowing the difference between winter and spring varieties of camelina is also important, below we have listed some of the many available varieties common in the marketplace and research. There is much work being done and new varieties being released, some by public sources but many by private companies.
+In Regenrate programmes, Regenrate supplies the seed and picks the variety, for example an early variety for the summer intercrop. The selection of the right variety for the right situation is critical for success. However, often seed availability can create a bottleneck for producers, especially those looking for larger quantities. Knowing the difference between winter and spring varieties of camelina is also important. There is much work being done and new varieties being released, some by public sources but many by private companies.
+
+Zuzanna is our most widely sown variety. Other varieties are in our trials.
 
 ## Winter Camelina
 
 Winter camelina varieties have the ability to survive cold temperatures by going dormant. They do require a certain amount of chilling hours, though more research is needed. If you plant in the autumn and are in the northern climates you must use a winter variety. It tends to be more commonly available in North America where the colder climate, use as a cover crop, and increased production for SAF has increased seed availability of winter varieties. 
 
-- **Varieties**: 
-Bison, 2019, Univ. Minn., Standout winter variety for cold tolerance, 
-Britanny, 2021, Sustainable Oils LLC, cold tolerant and high oil yield. 
-Blackmore, 2022, Univ. Minn., 
-Colden, 2016, Univ. Minn. and USDA ARS, Improved winter tolerance and seed yield. 
-MT-14, 2014, Montana State Univ., Bred for extreme cold tolerance. 
-HPX-WG4-1’ (WG4), Kansas State University and USDA ARS, bred for consistent yield and cold hardiness, part of a hybrid series.
-HPXWG1-35’ (WG1), Kansas State University and USDA ARS, bred in a similar way as WG4. 
-Joelle, 2009, Breed for it high oil content and growing in a diversity of environments, has been planted as a spring type also.
-
-- **Other Winter Varieties**: Maczuga(POL), Zolta(POL), Pzybrodzka(POL), Luna(POL), 
-
 ## Spring Camelina
 
 Spring camelina are varieties that do not have a need for a certain amount of hours of cold, and will be killed by extreme cold temperatures in the winter. 
-
-- **Varieties**:
-Omega, Sustainable Oils LLC, bred for high oil content and adaptability to a range of environments.
-Midas, 2013, Montana State University, bred for high oil content and particularly high adaptability to dryland conditions.
-Joëlle, 2009, Bred for its high oil content and growing in a diversity of environments, shows up as a winter type in some research too.
-Ligena, 1990's, release from Germany, an older traditional variety.
-Calena, 1990's release from Germany, an older traditional variety.
-Celine, Innovafeed, high adpatablity for different climates and oil production. 
-
-- **Other Spring Varieties**: Robinson(USA), Blaine Creek(USA), Lindo, CS005(CAN), CS006(CAN), Urkrajinskij(RUS), Soledo, Morgesonne(AUS), Zaraja Socialisma(RUS), Vinimik 17, Suneson(USA), CO54-97(USA), CO56(USA), Boa(USA), Pronghorn(USA), Columbia, Cheyenne(USA), Shoshone(USA), Borowska(POL), Grodziska(POL), Sortandinskij(POL), Omskij Mestnyj(RUS), Zavolzkij(RUS), Kirgizskij(KGZ)
 
 
 ## Breeding

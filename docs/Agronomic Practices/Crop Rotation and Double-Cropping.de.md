@@ -16,4 +16,4 @@ Leindotter ist eine kurzsaisonale, trockenheitstolerante Pflanze, die sowohl Win
 
 ## Mischkultur
 
-- **Winter Leindotter**: Leindotter kann gleichzeitig mit anderen Kulturen wie Linsen oder Erbsen angebaut werden. Sie konkurriert nicht gut mit Getreide, daher wird nicht empfohlen, sie mit Getreide zu mischen. Aufgrund ihrer nicht platzenden Samenkapseln hat sie ein längeres Erntefenster und muss nicht zuerst gemäht werden, kann aber auch gemäht werden. Es bedarf weiterer Forschung, um andere Kulturen zu identifizieren, die sich für den Mischanbau mit Leindotter eignen.
+- **Winter Leindotter**: Leindotter kann gleichzeitig mit anderen Kulturen wie Linsen oder Erbsen angebaut werden. Sie konkurriert nicht gut mit Getreide, daher wird nicht empfohlen, sie mit Getreide zu mischen. Ihre Schoten platzen durchaus auf, wenn auch etwas weniger als bei Raps. Zögern Sie die Ernte daher nicht hinaus, sobald der Bestand reif ist. Es bedarf weiterer Forschung, um andere Kulturen zu identifizieren, die sich für den Mischanbau mit Leindotter eignen.

@@ -29,7 +29,7 @@ Le diesel renouvelable, dérivé de l'huile de cameline, est presque un substitu
 
 ##### Tolérance à la Sécheresse et Potentiel de Revenus
 
-L'une des caractéristiques remarquables de la cameline est sa tolérance impressionnante à la sécheresse. Cette caractéristique a été particulièrement observée dans le Montana lors de la sécheresse de 2021, lorsque la cameline a surpassé d'autres cultures avec un potentiel de rendement allant jusqu'à 2 tonnes par hectare. Les agriculteurs bénéficient également de la capacité de la cameline à remplacer les terres en jachère ou en friche dans les rotations de cultures, offrant ainsi une source de revenus supplémentaire. La teneur en huile de chaque récolte représente environ 38-42% du rendement total, le reste de la biomasse étant utilisable comme aliment pour le bétail.
+L'une des caractéristiques remarquables de la cameline est sa tolérance impressionnante à la sécheresse. Les agriculteurs bénéficient également de la capacité de la cameline à remplacer les terres en jachère ou en friche dans les rotations de cultures, offrant ainsi une source de revenus supplémentaire. La teneur en huile de chaque récolte représente environ 38-42% du rendement total, le reste de la biomasse étant utilisable comme aliment pour le bétail.
 
 #### Sustainable Oils : Le Catalyseur de la Culture de la Cameline
 
@@ -57,7 +57,7 @@ En termes de préparation du sol, les agriculteurs utilisent généralement des 
 
 ##### Fertilisation
 
-L'application d'engrais joue un rôle vital dans la santé et le rendement de la cameline. Les premiers signes de carence en azote dans la culture peuvent affecter son développement. Une application équilibrée d'environ 10 kg d'azote au moment du semis est typique, bien que des applications ultérieures puissent être nécessaires en fonction des conditions de la culture.
+L'application d'engrais joue un rôle vital dans la santé et le rendement de la cameline. Les premiers signes de carence en azote dans la culture peuvent affecter son développement.
 
 ##### Récolte
 

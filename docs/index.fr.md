@@ -14,7 +14,7 @@ La caméline est un choix de culture avantageux pour les agriculteurs cherchant 
 
 - **Culture Résiliente :** Originaire d'Europe de l'Est et appartenant à la famille de la moutarde, la caméline est similaire au canola mais avec une meilleure tolérance à la sécheresse et au gel printanier, lui permettant de prospérer dans des climats moins idéaux.
 - **Cycle de Croissance Court :** Interculture d'été : 100 à 120 jours. Interculture d'hiver : semis d'octobre à novembre, récolte de juin à juillet.
-- **Rendements :** Interculture d'été : 0,8 à 1,2 t/ha en moyenne. Interculture d'hiver : 1,2 à 2,0 t/ha attendus.
+- **Rendements :** Interculture d'été : 0,8 à 1,2 t/ha en moyenne. Interculture d'hiver : environ 1,2-1,4 t/ha jusqu'ici.
 
 ## Flexibilité dans les Rotations de Cultures
 

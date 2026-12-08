@@ -14,7 +14,7 @@ Leindotter ist eine vorteilhafte Anbauwahl für Landwirte, die rentable, nachhal
 
 - **Widerstandsfähige Kultur:** Ursprünglich aus Osteuropa stammend und zur Familie der Senfgewächse gehörend, ist Leindotter ähnlich wie Raps, jedoch mit überlegener Trockenheits- und Frühlingsfrosttoleranz, was es ermöglicht, in weniger idealen Klimazonen zu gedeihen.
 - **Kurze Wachstumsperiode:** Sommerzwischenfrucht: 100 bis 120 Tage. Winterzwischenfrucht: Aussaat Oktober bis November, Ernte Juni bis Juli.
-- **Erträge:** Sommerzwischenfrucht: durchschnittlich 0,8 bis 1,2 t/ha. Winterzwischenfrucht: 1,2 bis 2,0 t/ha erwartet.
+- **Erträge:** Sommerzwischenfrucht: durchschnittlich 0,8 bis 1,2 t/ha. Winterzwischenfrucht: bisher etwa 1,2-1,4 t/ha.
 
 ## Flexibilität in Fruchtfolgen
 

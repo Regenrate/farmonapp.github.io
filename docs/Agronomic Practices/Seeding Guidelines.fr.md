@@ -12,7 +12,7 @@ Une préparation idéale du lit de semences assurera un meilleur contact graine-
 
 ## Taux de Semis Direct
 
-- **Taux de Semis** : 6 à 8 kg/ha (6 en semis conventionnel, 8 en semis direct) est le taux de semis recommandé, avec un espacement entre les rangs de 12,5-15 cm. L'augmentation des taux de semis n'a pas conduit à une augmentation du rendement.
+- **Taux de Semis** : 6 à 8 kg/ha (6 en semis conventionnel, 8 en semis direct) est le taux de semis recommandé, avec un espacement entre les rangs de 12,5-15 cm. Dans nos essais, des taux de semis plus élevés n'ont pas augmenté le rendement.
 - **Profondeur** : Semez entre 0 et 1,5 cm : la graine est très petite et a peu de réserves. Ajustez la profondeur en fonction des conditions d'humidité du sol et des prévisions météorologiques.
 
 ## Taux de Semis en Diffusion et Aérien

@@ -14,7 +14,7 @@ Camelina é uma escolha vantajosa para agricultores que buscam opções agrícol
 
 - **Cultura Resiliente:** Originária da Europa Oriental e pertencente à família da mostarda, a camelina é semelhante à canola, mas com superior tolerância à seca e ao congelamento na primavera, permitindo que prospere em climas menos ideais.
 - **Curta Temporada de Crescimento:** Cultura intermediária de verão: 100 a 120 dias. Cultura intermediária de inverno: semeada de outubro a novembro, colhida de junho a julho.
-- **Rendimentos:** Cultura intermediária de verão: 0,8 a 1,2 t/ha em média. Cultura intermediária de inverno: 1,2 a 2,0 t/ha esperadas.
+- **Rendimentos:** Cultura intermediária de verão: 0,8 a 1,2 t/ha em média. Cultura intermediária de inverno: cerca de 1,2-1,4 t/ha até agora.
 
 ## Flexibilidade nas Rotações de Culturas
 

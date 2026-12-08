@@ -29,7 +29,7 @@ O diesel renovável, derivado do óleo de camelina, é quase um substituto diret
 
 ##### Tolerância à Seca e Potencial de Receita
 
-Uma das características mais destacadas da camelina é sua impressionante tolerância à seca. Esta característica foi notavelmente observada em Montana durante a seca de 2021, quando a camelina superou outras culturas com um potencial de rendimento de até 2 toneladas por hectare. Os agricultores também se beneficiam da capacidade da camelina de substituir acres em pousio ou ociosos nas rotações de culturas, proporcionando assim uma fonte adicional de receita. O teor de óleo em cada colheita representa cerca de 38-42% do rendimento total, com a biomassa restante sendo utilizável como ração para gado.
+Uma das características mais destacadas da camelina é sua impressionante tolerância à seca. Os agricultores também se beneficiam da capacidade da camelina de substituir acres em pousio ou ociosos nas rotações de culturas, proporcionando assim uma fonte adicional de receita. O teor de óleo em cada colheita representa cerca de 38-42% do rendimento total, com a biomassa restante sendo utilizável como ração para gado.
 
 #### Sustainable Oils: O Catalisador para o Cultivo de Camelina
 
@@ -57,7 +57,7 @@ Em termos de preparação do solo, os agricultores geralmente usam ferramentas d
 
 ##### Fertilização
 
-A aplicação de fertilizantes desempenha um papel vital na saúde e no rendimento da camelina. Sinais precoces de deficiência de nitrogênio na cultura podem impactar seu desenvolvimento. Uma aplicação balanceada de cerca de 10 kg de nitrogênio no momento da semeadura é típica, embora aplicações subsequentes possam ser necessárias com base nas condições da cultura.
+A aplicação de fertilizantes desempenha um papel vital na saúde e no rendimento da camelina. Sinais precoces de deficiência de nitrogênio na cultura podem impactar seu desenvolvimento.
 
 ##### Colheita
 

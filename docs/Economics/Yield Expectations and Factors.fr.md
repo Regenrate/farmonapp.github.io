@@ -7,7 +7,7 @@ description: Découvrez les rendements à attendre de la caméline cultivée en 
 ## À Quoi S'attendre
 
 - **Interculture d'été** : 0,8 à 1,2 t/ha en moyenne.
-- **Interculture d'hiver** : 1,2 à 2,0 t/ha attendus. Une de nos parcelles d'hiver (variété Joëlle, semée le 6 novembre, récoltée le 27 juin) a donné 1,4 t/ha.
+- **Interculture d'hiver** : environ 1,2-1,4 t/ha jusqu'ici. Une de nos parcelles d'hiver (semée le 6 novembre, récoltée le 27 juin) a donné 1,4 t/ha.
 
 Le programme d'hiver est encore une phase d'essai, et notre contrat ne garantit aucun rendement.
 

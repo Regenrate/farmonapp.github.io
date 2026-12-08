@@ -6,9 +6,9 @@ description: Apprenez les meilleures pratiques pour la récolte du caméline, y 
 
 ## Techniques de Récolte
 
-Le caméline nécessite des réglages de moissonneuse-batteuse à basse vitesse pour éviter la perte de graines. Le fauchage peut être nécessaire si 75% des gousses ont jauni.
+Réglez la moissonneuse-batteuse à peu près comme pour le colza, avec une vitesse de ventilateur plus faible, pour éviter la perte de graines. Le fauchage peut être nécessaire si 75% des gousses ont jauni.
 
-- **Réglages de la Moissonneuse-Batteuse** : Fonctionnez à une vitesse réduite (3-4 km/h) et utilisez un faible flux d'air pour éviter la perte de graines. Les graines de caméline sont légères, donc des ajustements minutieux du ventilateur sont nécessaires.
+- **Réglages de la Moissonneuse-Batteuse** : Les graines de caméline sont légères, donc des ajustements minutieux du ventilateur sont nécessaires.
 
 ## Maturité pour la Récolte
 
@@ -21,7 +21,8 @@ Le moment de la récolte dépend du programme. Interculture d'été : récoltez 
 
 Le fauchage en andains est facultatif et généralement pas nécessaire. Fauchez la caméline lorsque 75% des gousses ont jauni pour éviter la perte de graines. Assurez-vous que les andains sont bien ventilés et surveillez de près les conditions météorologiques.
 
-- **Quand Faucher** : Lorsque 75% des gousses de caméline sont devenues jaunes, la culture est prête à être fauchée. Cela se produit environ 2-3 semaines après la floraison et la culture aura environ 35% d'humidité.
+- **Quand Faucher** : Lorsque 75% des gousses de caméline sont devenues jaunes, la culture est prête à être fauchée.
+- **Quand Récolter** : La caméline d'hiver est généralement prête 6 à 8 semaines environ après la floraison, selon la météo, et se récolte à environ 15-20% d'humidité (25% au maximum). La caméline d'été se récolte généralement sèche ; si elle est humide, vous pouvez quand même la récolter jusqu'à 25% d'humidité, et Regenrate la sèche et la nettoie.
 - **Technique de Fauchage** : Coupez juste sous les gousses les plus basses, en laissant 15 à 25 cm de chaume. Cela favorise la circulation de l'air et accélère le séchage.
 - **Après le Fauchage** : Moissonnez 1 à 2 semaines après le fauchage, sans retourner l'andain, et surveillez de près la pluie ou les vents forts, qui pourraient causer des pertes dues à l'éclatement.
 
@@ -29,5 +30,5 @@ Le fauchage en andains est facultatif et généralement pas nécessaire. Fauchez
 
 Les règles après la récolte diffèrent entre l'interculture d'été et l'interculture d'hiver.
 
-- **Interculture d'Été** : Récoltez même si la récolte est humide, jusqu'à 25 % d'humidité. Regenrate prend en charge le séchage et le tri, sans pénalité sur les impuretés.
+- **Interculture d'Été** : Regenrate prend en charge le séchage et le tri, en acceptant jusqu'à 25 % d'humidité, sans pénalité sur les impuretés.
 - **Interculture d'Hiver** : Livrez une récolte propre et sèche, avec au maximum 9 % d'humidité et 2 % d'impuretés. Faites mesurer l'humidité par une coopérative agréée dans les 24 heures suivant la récolte.

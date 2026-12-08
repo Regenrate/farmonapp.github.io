@@ -12,7 +12,7 @@ Een ideale zaadbedvoorbereiding zorgt voor een beter contact tussen zaad en bode
 
 ## Directe Zaaihoeveelheden
 
-- **Zaaihoeveelheid**: 6 tot 8 kg/ha (6 bij gangbaar zaaien, 8 bij direct zaaien) is de aanbevolen zaaihoeveelheid, met een rijafstand tussen 12,5-15 cm. Verhoogde zaaihoeveelheden hebben niet geleid tot een hogere opbrengst.
+- **Zaaihoeveelheid**: 6 tot 8 kg/ha (6 bij gangbaar zaaien, 8 bij direct zaaien) is de aanbevolen zaaihoeveelheid, met een rijafstand tussen 12,5-15 cm. In onze proeven leverden hogere zaaihoeveelheden geen hogere opbrengst op.
 - **Diepte**: Zaai op 0 tot 1,5 cm: het zaad is heel klein en heeft weinig reserves. Pas de diepte aan op basis van de bodemvochtigheid en de verwachte weersomstandigheden.
 
 ## Uitzaai en Luchtzaaihoeveelheden
